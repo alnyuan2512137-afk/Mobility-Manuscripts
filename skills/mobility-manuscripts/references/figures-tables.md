@@ -1,5 +1,7 @@
 # Figures, tables, and captions
 
+For the division of work between a research overview, a model diagram and an execution loop, start with [planning method figures](methods.md#plan-the-figures-alongside-the-text). Use this guide for their presentation and placement.
+
 ## Give each element a distinct job
 
 Use a table for exact comparisons and a figure for trends, distributions, relationships, or event sequences. Decide what a reader should see first. If two elements use the same material, give them different questions to answer. Suggest a change in presentation when asked. Leave artwork and layout untouched during a prose-only edit.

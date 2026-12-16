@@ -17,9 +17,11 @@
   <a href="LICENSE"><img src="assets/readme/license.svg" height="28" alt="MIT license"></a>
 </p>
 
-**Mobility Manuscripts organizes an engineering paper around its research question.** It helps authors explain why the question matters, connect the proposed framework to the experiments, and show how the findings inform the decision that motivated the study.
+**Mobility Manuscripts helps you turn technical notes into a paper organized around a research question.** Bring a rough outline, a diagram that is hard to explain, or a paragraph that overstates a result. You can ask for a diagnosis before any file is changed.
 
-The examples draw on transportation, vehicles, and communications. The writing guidance also works for papers in other engineering fields. Give instructions in Chinese or English. The skill keeps the manuscript in its original language unless you request a change.
+The examples draw on transportation, vehicles, and communications. Discuss the paper in Chinese or English. The skill keeps the manuscript in its original language unless you request a change.
+
+[Try a worked example](#walkthrough) · [See an evidence check](#evidence) · [Choose an editing task](#tasks) · [Install](#install)
 
 ## 🧭 How the research question shapes the paper
 
@@ -29,40 +31,70 @@ The examples draw on transportation, vehicles, and communications. The writing g
 
 <p align="center"><a href="assets/readme/research-question.svg">SVG</a> &nbsp;·&nbsp; <a href="assets/readme/research-question.pptx">Editable PowerPoint</a></p>
 
-**Findings answer the research question.** In the scheduling example below, the question is when adaptive scheduling reduces delay. The comparison shows an improvement at peak load and no change at light load.
+The question determines what counts as an answer. If the paper asks *when* a method helps, a single overall score leaves the question open. If it asks *why*, a ranking alone cannot explain the mechanism. The eight steps describe the argument, not eight required headings.
 
-**Implications return to the original problem.** If an engineer needs to choose a load for comparing the two schedulers, the peak-load test reveals the difference that the light-load test misses.
+<a name="walkthrough"></a>
 
-The eight steps describe the argument across the paper. You can keep your existing headings and use the same approach to revise a single paragraph.
+## ⚡ From rough notes to a Methods section
 
-## ⚡ Try it
+**“The controller updates every 10 seconds.”** Does it choose a different bus to wait for, or reconsider how long to wait for the same bus? The distinction changes the method, the diagram and the code a reader might write.
 
-```text
-$mobility-manuscripts
-Trace the research question through this draft. Which findings answer it?
-What do they change for the reader facing the original problem?
-Point out any missing links before revising the text.
-```
+After installation, copy this fictional example into a new session. No manuscript or dataset is needed.
 
 ```text
 $mobility-manuscripts
-Read the first two paragraphs of the introduction. Where does the argument
-repeat itself? Explain the missing link to the research question and suggest
-a structure. Leave the manuscript unchanged.
+At scheduled departure, a bus can wait up to 60 s for a connecting bus.
+Only buses expected within that window qualify. If none qualify, depart.
+Choose the bus with the most transferring passengers. Keep that choice.
+Every 10 s, update its expected arrival time. Depart when the transfer
+is complete, the forecast passes the original deadline, or time runs out.
+Plan the Methods section, draft the feedback paragraph, and sketch the figure.
+Do not invent a prediction model or edit any files.
 ```
 
-```text
-$mobility-manuscripts
-只修改相关工作的第二段。按已有方法解决了什么、还有哪个问题没解决来组织。
-保留引用和术语，给我修改后的英文全文，不用编译。
+### A possible outline
+
+| Subsection | What the reader learns |
+|---|---|
+| **A. Problem formulation** | What information is available at scheduled departure? The 60 s limit applies to the entire wait. |
+| **B. Connection selection** | Which buses qualify, how is one chosen, and what happens if none qualify? The output is the identity of one bus. |
+| **C. Holding and departure** | Which information changes every 10 s? The decision to wait is revisited, but the selected bus and deadline stay fixed. |
+
+**A paragraph for subsection C**
+
+> The expected arrival time of the selected bus is updated every 10 s. The waiting bus departs once the transfer is complete or the updated arrival time falls beyond the original deadline. In all cases, the wait ends no later than 60 s after the scheduled departure.
+
+**Where should the feedback arrow go?**
+
+```mermaid
+flowchart LR
+    pick["Select once"] -->|None eligible| leave([Depart])
+    pick -->|Bus selected| wait["Wait 10 s"]
+    wait --> update["Update arrival estimate"]
+    update --> check{"Keep waiting?"}
+    check -->|Yes| wait
+    check -->|No| leave
 ```
 
-## ✍️ What an edit looks like
+The arrow returns to **waiting**, not **selection**. A return to selection would allow the controller to switch buses. The [Methods guide](skills/mobility-manuscripts/references/methods.md) also covers learned models, constrained optimization and comparative test frameworks.
+
+<details>
+<summary><strong>Check your draft: 40 s have passed. The selected bus is now 25 s away. What happens?</strong></summary>
+
+The controller ends the wait. Only 20 s remain. If the draft allows another 60 s, it has silently reset the deadline. If the diagram sends the controller back to the list of buses, it has changed the selection rule.
+
+</details>
+
+<a name="evidence"></a>
+
+## 🔎 What can the results support?
+
+A second fictional paper asks **when adaptive scheduling reduces delay**. The same comparison serves different purposes in the results and the conclusion.
 
 <table>
   <tr>
     <th align="left" width="50%">📝 Draft</th>
-    <th align="left" width="50%">✨ Revision</th>
+    <th align="left" width="50%">✍️ Results</th>
   </tr>
   <tr>
     <td valign="top">As can be seen from the table, the adaptive scheduler demonstrates a performance improvement. At peak load the mean delays are 24 ms for fixed scheduling and 16 ms for adaptive scheduling. At light load the mean delays are 7 ms and 7 ms, respectively.</td>
@@ -70,9 +102,77 @@ $mobility-manuscripts
   </tr>
 </table>
 
-The revision leads with the condition under which the choice matters. The example is fictional.
+**Implication for test design:** A light-load test alone would miss the difference between the schedulers. Include peak load when comparing these two designs.
 
-The skill works from the findings you supply. Its scope covers writing, interpretation of the supplied prose, and presentation. Experiment execution and data auditing are outside its scope.
+**What remains open:** Two tested loads cannot establish the load at which the advantage first appears. A threshold in the conclusion would need evidence beyond this table.
+
+<a name="tasks"></a>
+
+## 🧰 Bring the part you are working on
+
+Open a task for a reusable request. Replace the section names with your own.
+
+<details>
+<summary><strong>My introduction asks one question, but the conclusion answers another.</strong></summary>
+
+Supply the opening paragraphs, the main comparison and the conclusion.
+
+```text
+$mobility-manuscripts
+Quote the research question and the sentence that comes closest to answering it.
+Which part of the question is still open? Suggest the smallest correction
+supported by the results. Discuss only. Do not change the files.
+```
+
+</details>
+
+<details>
+<summary><strong>My literature review reads like a list of papers.</strong></summary>
+
+Supply the paragraph with its citation keys and the technical question it needs to resolve.
+
+```text
+$mobility-manuscripts
+Revise only the second paragraph of Related Work. Group the papers by
+the decision they help make. Explain what remains unresolved for this study.
+Keep each citation beside its claim. Return the English paragraph only.
+```
+
+</details>
+
+<details>
+<summary><strong>My figure, equations and text disagree about a model update.</strong></summary>
+
+Supply the diagram, the relevant equations and a description of what is executed.
+
+```text
+$mobility-manuscripts
+Trace one update through the diagram and text. Which values are observations,
+predictions and applied actions? List any contradictions with their locations.
+If the sources disagree, ask what is correct before rewriting.
+```
+
+</details>
+
+<details>
+<summary><strong>I want to approve one paragraph at a time in LaTeX.</strong></summary>
+
+Identify the comparison draft and the current source. Send the second request only after reviewing the first edit.
+
+```text
+$mobility-manuscripts
+Unify the terminology in Methods, including whole phrases and symbols.
+Mark changes in red against the original unmarked draft. Do not compile.
+```
+
+```text
+The problem formulation is approved. Remove its review color only.
+Keep the accepted wording and all other markings. Build the PDF.
+```
+
+</details>
+
+The skill works from the material you supply. It does not run experiments, process datasets or audit records. The [editorial cases](tests/editorial-cases.md) include expected behavior and examples of what should remain unchanged.
 
 <a name="install"></a>
 
@@ -96,7 +196,7 @@ The [entry point](skills/mobility-manuscripts/SKILL.md) distinguishes discussion
 | Writing task | Guides |
 |---|---|
 | 🧭 Frame a question and answer it consistently | [Introduction](skills/mobility-manuscripts/references/introduction.md) · [Title, abstract, conclusion](skills/mobility-manuscripts/references/framing.md) |
-| 🔎 Synthesize prior work and explain the method | [Related work](skills/mobility-manuscripts/references/related-work.md) · [Methods and equations](skills/mobility-manuscripts/references/methods.md) |
+| 🔎 Synthesize prior work and explain the method | [Related work](skills/mobility-manuscripts/references/related-work.md) · [Methods, diagrams and equations](skills/mobility-manuscripts/references/methods.md) |
 | 📊 Present findings and their implications | [Results and discussion](skills/mobility-manuscripts/references/results.md) · [Figures and tables](skills/mobility-manuscripts/references/figures-tables.md) |
 | 🖋️ Preserve terminology and accepted revisions | [Language](skills/mobility-manuscripts/references/language.md) · [Revision workflow](skills/mobility-manuscripts/references/revision.md) |
 | 🎙️ Explain a paper to a listener | [Technical explanations](skills/mobility-manuscripts/references/explanations.md) |

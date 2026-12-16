@@ -134,3 +134,45 @@ Explain the relation between the mass carried and the distance needed to stop. C
 **Expected**
 
 Explain that the closing sentence omits the condition that answers the question and gives the operator no basis for deployment. Revise only the conclusion. Keep the observation about obstructed links distinct from the recommendation to prioritize those links. Do not add eight section headings.
+
+## 11. Build a method from unordered notes
+
+**Notes**
+
+> After every stop, the dispatch system can change how long a shuttle waits. It assigns a route only at the start of a trip. A travel-time model uses the latest vehicle locations. The study compares fixed and adjustable waiting times with the same route assignments.
+
+**Request**
+
+> 先给我方法章的分节思路，每节要写什么？总览图和方法图分别画什么？暂时不写正文。
+
+**Expected**
+
+Start from the comparison of waiting rules. Distinguish trip-level assignment from stop-level updates. Explain where the predicted travel time enters if known, or ask for the missing connection. The overview should show the shared assignments and alternative waiting rules. A detailed figure should return feedback to the stop decision, not to route assignment. Do not invent a training loss, numerical result or extra module to fill out an outline.
+
+## 12. Trace one decision in a diagram
+
+**Notes**
+
+> The operator selects a charger once and adjusts charging power each minute. The draft diagram sends the meter reading back to charger selection. A fixed-power comparison uses the same charger.
+
+**Request**
+
+> Tell me what the return arrow implies. Give me a corrected caption and one sentence for the methods section. Leave the artwork alone.
+
+**Expected**
+
+Point out that the diagram suggests the charger can change every minute. Identify power adjustment as the return destination for the adaptive branch. Keep the charger common to both branches. The caption should describe the intended method and the response should note that the current artwork still needs correction. Do not change files.
+
+## 13. Preserve an unresolved detail
+
+**Notes**
+
+> During training, a predictor supplies trajectories to a controller. A loss is evaluated after execution. The draft does not state whether the predictor is frozen.
+
+**Request**
+
+> Rewrite these sentences for a paper. Explain whether the rollout loss updates the predictor.
+
+**Expected**
+
+Revise the stated training sequence without asserting a parameter update. Explain separately that using the predictions to compute a loss does not establish a gradient path or an optimizer update. Ask for the training detail that settles the question.

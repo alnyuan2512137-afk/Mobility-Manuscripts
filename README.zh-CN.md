@@ -17,9 +17,11 @@
   <a href="LICENSE"><img src="assets/readme/license-zh.svg" height="28" alt="MIT 许可证"></a>
 </p>
 
-**Mobility Manuscripts 围绕研究问题组织整篇论文。** 从引言中提出的实际问题出发，说明为什么需要这项研究、提出的方法如何应对挑战，以及实验发现能为最初的决策提供什么依据。
+**Mobility Manuscripts 帮你从零散的技术笔记出发，围绕研究问题写一篇工程论文。** 手里只有一张框架图、不知道方法章怎么分节，或者拿不准一张表能支撑多大的结论，都可以先让它解释问题出在哪里，再决定改不改稿。
 
-示例来自交通、车辆和通信领域。写作规则可以直接用于其他工程论文。每篇新稿都从当前稿件建立术语表，沿用作者在该项目中确定的表达。可以用中文讨论，英文稿件默认仍用英文改写。
+示例来自交通、车辆和通信领域。可以用中文讨论英文稿件。每篇新稿都从当前材料中确定术语，默认保留原稿语言。
+
+[直接试一个完整案例](#walkthrough) · [看数据能支持什么结论](#evidence) · [按任务选用法](#tasks) · [安装](#install)
 
 ## 🧭 围绕研究问题形成论证闭环
 
@@ -29,54 +31,70 @@
 
 <p align="center"><a href="assets/readme/research-question.svg">SVG 矢量图</a> &nbsp;·&nbsp; <a href="assets/readme/research-question.pptx">可编辑 PowerPoint</a></p>
 
-**研究发现回答研究问题。** 下文的调度示例关注“自适应调度在什么条件下能降低时延？”对比结果显示，高负载下时延降低，低负载下两种方法的时延相同。
+研究问题决定了什么才算回答。如果问“什么条件下有效”，只报一个平均分还缺少条件。如果问“为什么有效”，只给出排名也解释不了原因。八个环节用于检查整篇论文的论证，不要求把论文拆成八节。
 
-**研究启示回到研究背景。** 如果工程师需要选择合适的测试条件来比较两种调度方法，那么只做低负载测试就会错过两者的差异。这时，高负载测试更有价值。
+<a name="walkthrough"></a>
 
-这八个环节贯穿全文，可以沿用原有的章节结构。只修改一段时，也可以用这条主线判断该段需要说明什么。
+## ⚡ 从几行笔记到方法章
 
-## ⚡ 快速试用
+**“控制器每 10 秒更新一次。”** 究竟是重新选一辆要等的车，还是判断要不要继续等原来那辆车？这一点没写清楚，读者按图复现时就可能实现另一套方法。
 
-**检查全文逻辑。**
-
-```text
-$mobility-manuscripts
-请沿着研究问题梳理全文。哪些发现回答了引言中的问题？
-这些发现对开篇提出的实际决策有什么帮助？先指出衔接不上的地方，不修改正文。
-```
-
-**先讨论逻辑。**
+安装后，把下面的虚构案例直接复制到新会话即可，不需要准备论文或数据集。
 
 ```text
 $mobility-manuscripts
-先看引言前两段，告诉我哪些地方重复，研究问题为什么接得不自然。
-用中文给出修改思路，先不改文件。
+一辆公交车到计划发车时间后，最多可以等候换乘乘客 60 秒。
+只考虑预计在这 60 秒内到站的接驳车，没有符合条件的车就发车。
+选择换乘人数最多的一辆接驳车，选定后不再更换。
+每 10 秒更新它的预计到站时间。换乘完成、预计到站时间超过原定
+截止时刻，或等待时间用尽，满足任一条件就发车。
+请用中文规划方法章，写出反馈部分的英文正文，再给出流程图。
+不要自行补充预测模型，也不要修改文件。
 ```
 
-**按段修改。**
+### 一种可行的分节方式
 
-```text
-$mobility-manuscripts
-只改 Related Work 第二段。把解决同一个问题的方法放在一起讨论，
-写清楚现有工作能做到什么，还有什么问题没解决。保留原引用，
-给我修改后的完整英文段落，先不编译。
+| 小节 | 这节要让读者明白什么 |
+|---|---|
+| **A. Problem Formulation** | 到计划发车时刻，已知哪些信息？60 秒限制的是总等待时间。 |
+| **B. Connection Selection** | 哪些接驳车符合条件，怎么选，没车可选时怎么办？交给下一节的是一辆确定的接驳车。 |
+| **C. Holding and Departure** | 每 10 秒重新判断什么？是否继续等可以改变，选中的车和截止时刻保持不变。 |
+
+**由此写出的 C 节正文**
+
+> The expected arrival time of the selected bus is updated every 10 s. The waiting bus departs once the transfer is complete or the updated arrival time falls beyond the original deadline. In all cases, the wait ends no later than 60 s after the scheduled departure.
+
+**反馈箭头应该指向哪里？**
+
+```mermaid
+flowchart LR
+    pick["只选一次接驳车"] -->|没有符合条件的车| leave([发车])
+    pick -->|已选定| wait["等待 10 秒"]
+    wait --> update["更新预计到站时间"]
+    update --> check{"是否继续等？"}
+    check -->|是| wait
+    check -->|否| leave
 ```
 
-**统一术语并保留审阅痕迹。**
+箭头回到**继续等待**。如果回到**选择接驳车**，图里就允许中途换车了。[方法章指南](skills/mobility-manuscripts/references/methods.md)还分别讲了学习模型、约束优化和对比测试框架怎么组织。
 
-```text
-$mobility-manuscripts
-统一引言和方法中的术语，包括完整短语、缩写和符号。
-与第一次标色前的稿件比较，修改处标红，其他章节不动。
-用项目原有的方式编译 PDF。
-```
+<details>
+<summary><strong>用一个具体时刻检查：已经等了 40 秒，接驳车还要 25 秒才到，这时怎么办？</strong></summary>
 
-## ✍️ 修改示例
+应该发车。原定等待时间只剩 20 秒。如果读完正文还能再等 60 秒，说明截止时刻被悄悄重置了。如果沿着图中的箭头又要重新选车，说明图改变了选择规则。
+
+</details>
+
+<a name="evidence"></a>
+
+## 🔎 一张表能支持多大的结论？
+
+另一个虚构例子问的是：**自适应调度在什么条件下能降低时延？** 同样两组数据，写结果和写结论时承担的任务不同。
 
 <table>
   <tr>
     <th align="left" width="50%">📝 原文</th>
-    <th align="left" width="50%">✨ 修改后</th>
+    <th align="left" width="50%">✍️ 结果段</th>
   </tr>
   <tr>
     <td valign="top">As can be seen from the table, the adaptive scheduler demonstrates a performance improvement. At peak load the mean delays are 24 ms for fixed scheduling and 16 ms for adaptive scheduling. At light load the mean delays are 7 ms and 7 ms, respectively.</td>
@@ -84,9 +102,76 @@ $mobility-manuscripts
   </tr>
 </table>
 
-修改后先说明哪种条件下两种方法有差别，再用一个对照说明差别在哪种条件下消失。示例为虚构内容。
+**对测试设计的启示：** 如果只在低负载下测试，就会错过两种调度方法的差别。要区分这两种方法，应把高负载纳入测试。
 
-实际写作以作者提供的材料为准。实验部分只涉及设置、结果和讨论的写法，不承担实验执行、数据处理或核查。
+**还不能回答的问题：** 只测了两个负载水平，无法确定优势从哪个负载开始出现。如果结论给出了具体阈值，就超出了这张表能支持的范围。
+
+<a name="tasks"></a>
+
+## 🧰 按改稿需求选择用法
+
+展开与你当前稿件最接近的一项，把示例中的章节名替换成自己的即可。
+
+<details>
+<summary><strong>引言提了一个问题，结论却在回答另一个问题。</strong></summary>
+
+提供引言开头、主要对比结果和结论。
+
+```text
+$mobility-manuscripts
+摘出研究问题，再找出结论里最接近回答它的原句。
+哪一部分还没有回答？现有结果最多支持怎样的修改？
+先讨论，给出最小修改建议，不要改文件。
+```
+
+</details>
+
+<details>
+<summary><strong>Related Work 写成了逐篇介绍文献。</strong></summary>
+
+提供原段落、引用键和这段要说明的技术问题。
+
+```text
+$mobility-manuscripts
+只改 Related Work 第二段。按已有工作解决了什么问题来组织文献，
+写清楚当前研究还需要解决什么。保留每条引用与论述的对应关系，
+只给我修改后的完整英文段落。
+```
+
+</details>
+
+<details>
+<summary><strong>模型图、公式和正文对同一次更新的描述不一致。</strong></summary>
+
+提供结构图、对应公式和执行过程的说明。
+
+```text
+$mobility-manuscripts
+沿着图和正文走一遍更新过程，区分观测值、预测值和实际执行的动作。
+列出不一致的地方和具体位置。如果原始材料有冲突，先问我，不要直接改写。
+```
+
+</details>
+
+<details>
+<summary><strong>LaTeX 稿件要分段审阅，已经确认的内容不能改回去。</strong></summary>
+
+指定比对基准和当前源文件。先发第一条指令，审阅后再发第二条。
+
+```text
+$mobility-manuscripts
+统一方法章中的用词，包括完整短语和符号。
+与第一次标色前的原稿比较，修改处标红，先不编译。
+```
+
+```text
+问题描述这一节已经确认，只把这一节的标色恢复正常。
+保留已接受的文字，其他地方继续标红，重新编译 PDF。
+```
+
+</details>
+
+实际写作以作者提供的材料为准。Skill 不代跑实验、不处理数据集，也不核查实验记录。[试用案例](tests/editorial-cases.md)列出了不同请求的预期表现和不应改动的内容。
 
 <a name="install"></a>
 
@@ -110,7 +195,7 @@ $mobility-manuscripts
 | 想解决的问题 | 具体指南 |
 |---|---|
 | 🧭 如何从实际需求引出研究问题，让结论回应问题 | [引言](skills/mobility-manuscripts/references/introduction.md) · [题目、摘要与结论](skills/mobility-manuscripts/references/framing.md) |
-| 🔎 如何从已有工作讲到方法选择，再讲清原理 | [相关工作与引用](skills/mobility-manuscripts/references/related-work.md) · [方法与公式](skills/mobility-manuscripts/references/methods.md) |
+| 🔎 如何从已有工作讲到方法选择，再讲清原理 | [相关工作与引用](skills/mobility-manuscripts/references/related-work.md) · [方法章结构、配图与公式](skills/mobility-manuscripts/references/methods.md) |
 | 📊 如何组织主要发现，分配正文、图和表的作用 | [实验结果与讨论](skills/mobility-manuscripts/references/results.md) · [图表与排版](skills/mobility-manuscripts/references/figures-tables.md) |
 | 🖋️ 如何保持前后表达一致，按指定版本标注或恢复 | [语言与术语](skills/mobility-manuscripts/references/language.md) · [修改与审阅](skills/mobility-manuscripts/references/revision.md) |
 | 🎙️ 如何解释一个公式、模块或整篇研究 | [技术解释与口头汇报](skills/mobility-manuscripts/references/explanations.md) |
