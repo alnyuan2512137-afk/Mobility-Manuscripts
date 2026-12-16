@@ -66,18 +66,9 @@ $mobility-manuscripts
 
 **反馈箭头应该指向哪里？**
 
-```mermaid
-flowchart LR
-    pick["只选一次接驳车"] -->|没有符合条件的车| leave([发车])
-    pick -->|已选定| wait["等待 10 秒"]
-    wait --> update["重估到站时间"]
-    update --> check{"是否继续等？"}
-    check -->|是| wait
-    check -->|否| leave
-    classDef default fill:#EEF2F9,stroke:#6979AC,color:#243957
-    style check fill:#FCF1DC,stroke:#A17824,color:#674906
-    style leave fill:#E4F3EE,stroke:#518578,color:#214E46
-```
+<p align="center">
+  <img src="assets/readme/bus-holding-zh.svg" width="100%" alt="只选一次接驳车。没有符合条件的车就发车，否则每等候 10 秒便更新预计到站时间，判断是否继续等候。反馈箭头指向等待环节，接驳车和截止时刻不变。">
+</p>
 
 箭头回到**继续等待**。如果回到**选择接驳车**，图里就允许中途换车了。[方法章指南](skills/mobility-manuscripts/references/methods.md)还分别讲了学习模型、约束优化和对比测试框架怎么组织。
 

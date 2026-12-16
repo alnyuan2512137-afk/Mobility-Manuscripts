@@ -66,18 +66,9 @@ Do not invent a prediction model or edit any files.
 
 **Where should the feedback arrow go?**
 
-```mermaid
-flowchart LR
-    pick["Select once"] -->|None eligible| leave([Depart])
-    pick -->|Bus selected| wait["Wait 10 s"]
-    wait --> update["Update arrival estimate"]
-    update --> check{"Keep waiting?"}
-    check -->|Yes| wait
-    check -->|No| leave
-    classDef default fill:#EEF2F9,stroke:#6979AC,color:#243957
-    style check fill:#FCF1DC,stroke:#A17824,color:#674906
-    style leave fill:#E4F3EE,stroke:#518578,color:#214E46
-```
+<p align="center">
+  <img src="assets/readme/bus-holding.svg" width="100%" alt="Select a connecting bus once. Depart if none qualifies. Otherwise wait 10 seconds, update its arrival estimate and decide whether to wait again. The feedback arrow returns to waiting, with the same bus and deadline.">
+</p>
 
 The arrow returns to **waiting**, not **selection**. A return to selection would allow the controller to switch buses. The [Methods guide](skills/mobility-manuscripts/references/methods.md) also covers learned models, constrained optimization and comparative test frameworks.
 
