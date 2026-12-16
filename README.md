@@ -74,6 +74,9 @@ flowchart LR
     update --> check{"Keep waiting?"}
     check -->|Yes| wait
     check -->|No| leave
+    classDef default fill:#EEF2F9,stroke:#6979AC,color:#243957
+    style check fill:#FCF1DC,stroke:#A17824,color:#674906
+    style leave fill:#E4F3EE,stroke:#518578,color:#214E46
 ```
 
 The arrow returns to **waiting**, not **selection**. A return to selection would allow the controller to switch buses. The [Methods guide](skills/mobility-manuscripts/references/methods.md) also covers learned models, constrained optimization and comparative test frameworks.
