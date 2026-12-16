@@ -2,7 +2,7 @@
 
 ## Find the question the paper can answer
 
-For a rewrite, first recover the practical decision, what the literature already makes possible, what the reader still cannot decide, and the finding that changes that decision. A research question should make sense to a reader who has never heard the name of the proposed method.
+For a rewrite, identify the practical decision, what the literature already makes possible, and what the reader still cannot decide. State the unresolved issue as a question that makes sense before the proposed method has a name. Read it alongside the main finding. The question sets the scope of the answer the reader will expect.
 
 The following moves describe a line of reasoning. Several may share a paragraph. Keep an approved paragraph structure when the request is about wording.
 
@@ -10,7 +10,7 @@ The following moves describe a line of reasoning. Several may share a paragraph.
 2. **Gap.** Acknowledge what existing work can do. Explain what remains uncertain about the task and the consequence for design or evaluation. Keep only the literature needed to reach that uncertainty. Leave the fuller comparison to Related Work.
 3. **Question.** State the central unknown once. A direct question works when the surrounding prose leads to it. Reuse a previously defined setting name. Leave secondary variables and implementation choices to the approach unless they are themselves the research question.
 4. **Challenges.** Derive each difficulty from a requirement for answering the question. Explain why a simple approach falls short and what capability is needed. Name the challenge consistently. Introduce technical modules later.
-5. **Proposed approach.** Explain what the paper does about each difficulty in the same order. Introduce a method's full name and abbreviation where its role first becomes clear. Keep architecture details, equations, and parameter choices for Methods.
+5. **Proposed framework.** Explain what the paper does about each difficulty in the same order. Introduce a method's full name and abbreviation where its role first becomes clear. Keep architecture details, equations, and parameter choices for Methods.
 6. **Contributions.** State the new capability, the mechanism that enables it, or the knowledge obtained. End with what was learned and how that helps a reader make a choice.
 
 ## Repair repetition in the opening

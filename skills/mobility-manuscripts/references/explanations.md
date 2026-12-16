@@ -12,7 +12,7 @@ Use this guide for discussion, presentations, and technical questions. A request
 
 ## Turn a section into a spoken explanation
 
-Start with a decision listeners recognize. Explain the obstacle, give one concrete example, then introduce the method by its purpose. Walk through the minimum sequence needed to make the mechanism intelligible. Use one finding and close with what a reader or engineer could do differently.
+Start with a decision listeners recognize and explain what is still uncertain. Ask the research question in ordinary language. Introduce the challenge and the part of the method that addresses it. Describe one comparison that helps answer the question. State the finding, then return to the opening decision and explain what the listener can now do differently.
 
 **Illustrative speaker notes**
 

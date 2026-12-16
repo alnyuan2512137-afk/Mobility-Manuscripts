@@ -6,7 +6,7 @@ Use one or two sentences to state what the section formulates and how the main c
 
 In the problem formulation, define the available information, the decision or prediction, and the desired outcome. Include constraints only when they help define the task. Move the search procedure, model architecture, and training settings to their own passages. A reader should understand the problem before encountering the proposed solution.
 
-For each component, explain the difficulty it resolves, what it receives, what it does, and how the output is used. A short component may need only two sentences. Make dependencies explicit. Separate operations performed during training from those performed at inference. Distinguish what is predicted from what is actually applied.
+For each major design choice, identify the challenge it addresses and explain how it helps answer the research question. Then describe what each component receives, what it does, and how its output is used. A short component may need only two sentences. Separate operations performed during training from those performed at inference. Distinguish what is predicted from what is actually applied.
 
 ## Write equations that clarify the mechanism
 

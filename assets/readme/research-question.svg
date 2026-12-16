@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="530" viewBox="0 0 1440 530" role="img" aria-labelledby="title desc" font-family="Comic Sans MS, Comic Sans, Trebuchet MS, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <title id="title">How the research question shapes a paper</title>
+  <desc id="desc">Research Background → Research Gap → Research Question → Challenges → Proposed Framework → Experiments → Findings → Implications. Findings answer the research question. Implications inform the decision that motivated the study.</desc>
+  <rect id="o1" x="0" y="0" width="1440" height="530" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+  <rect id="o2" x="12" y="12" width="1416" height="193" rx="20" fill="#F3F4F5" stroke="#C5CDD1" stroke-width="1.4"/>
+  <rect id="o3" x="12" y="325" width="1416" height="193" rx="20" fill="#F3F4F5" stroke="#C5CDD1" stroke-width="1.4"/>
+  <rect id="o4" x="731" y="25" width="342" height="167" rx="16" fill="#FBEBD9" stroke="none" stroke-width="0"/>
+  <rect id="o5" x="731" y="25" width="7" height="167" rx="3.5" fill="#8B6B00" stroke="none" stroke-width="0"/>
+  <rect id="o6" x="367" y="338" width="342" height="167" rx="16" fill="#E5EAF6" stroke="none" stroke-width="0"/>
+  <rect id="o7" x="367" y="338" width="7" height="167" rx="3.5" fill="#6979AC" stroke="none" stroke-width="0"/>
+  <path id="o8" d="M -71 -31 Q -34 -33 0 -20 Q 34 -33 71 -31 L 71 43 Q 34 41 0 51 Q -34 41 -71 43 Z" transform="translate(190 86)" fill="#DCE4F4" stroke="#475E90" stroke-width="2.5"/>
+  <path id="o9" d="M -63 -43 Q -28 -41 0 -26 L 0 45 Q -30 28 -63 32 Z" transform="translate(190 86)" fill="#FFFFFF" stroke="#475E90" stroke-width="2.7"/>
+  <path id="o10" d="M 0 -26 Q 28 -41 63 -43 L 63 32 Q 30 28 0 45 Z" transform="translate(190 86)" fill="#FFFFFF" stroke="#475E90" stroke-width="2.7"/>
+  <path id="o11" d="M 34 -39 L 34 -11 L 42 -18 L 50 -15 L 50 -42 Z" transform="translate(190 86)" fill="#A97B0D" stroke="none" stroke-width="0"/>
+  <path id="o12" d="M -50 -22 Q -30 -21 -14 -14" transform="translate(190 86)" fill="none" stroke="#6979AC" stroke-width="4"/>
+  <path id="o13" d="M -50 -9 Q -30 -8 -14 -1" transform="translate(190 86)" fill="none" stroke="#8999AA" stroke-width="2.3"/>
+  <path id="o14" d="M 14 -1 Q 31 -8 50 -9" transform="translate(190 86)" fill="none" stroke="#8999AA" stroke-width="2.3"/>
+  <path id="o15" d="M -50 4 Q -30 5 -14 12" transform="translate(190 86)" fill="none" stroke="#8999AA" stroke-width="2.3"/>
+  <path id="o16" d="M 14 12 Q 31 5 50 4" transform="translate(190 86)" fill="none" stroke="#8999AA" stroke-width="2.3"/>
+  <path id="o17" d="M -50 17 Q -30 18 -14 25" transform="translate(190 86)" fill="none" stroke="#8999AA" stroke-width="2.3"/>
+  <path id="o18" d="M 14 25 Q 31 18 50 17" transform="translate(190 86)" fill="none" stroke="#8999AA" stroke-width="2.3"/>
+  <text id="o19" x="190" y="173.2" font-size="26.667" fill="#16232C" font-weight="400" text-anchor="middle">Research Background</text>
+  <path id="o20" d="M -78 28 L -52 12 L -28 21 L -14 4" transform="translate(538 86)" fill="none" stroke="#6979AC" stroke-width="4.2"/>
+  <path id="o21" d="M -14 4 Q 4 -7 19 -18" transform="translate(538 86)" fill="none" stroke="#A97B0D" stroke-width="3.1" stroke-dasharray="7 8"/>
+  <path id="o22" d="M 19 -18 L 43 -5 L 74 -32" transform="translate(538 86)" fill="none" stroke="#6979AC" stroke-width="4.2"/>
+  <circle id="o23" cx="460" cy="114" r="5.7" fill="#FFFFFF" stroke="#6979AC" stroke-width="3.4"/>
+  <circle id="o24" cx="486" cy="98" r="5.7" fill="#FFFFFF" stroke="#6979AC" stroke-width="3.4"/>
+  <circle id="o25" cx="510" cy="107" r="5.7" fill="#FFFFFF" stroke="#6979AC" stroke-width="3.4"/>
+  <circle id="o26" cx="524" cy="90" r="5.7" fill="#FFFFFF" stroke="#6979AC" stroke-width="3.4"/>
+  <circle id="o27" cx="557" cy="68" r="5.7" fill="#FFFFFF" stroke="#6979AC" stroke-width="3.4"/>
+  <circle id="o28" cx="581" cy="81" r="5.7" fill="#FFFFFF" stroke="#6979AC" stroke-width="3.4"/>
+  <circle id="o29" cx="612" cy="54" r="5.7" fill="#FFFFFF" stroke="#6979AC" stroke-width="3.4"/>
+  <path id="o30" d="M -13 23 L -13 37 L 20 37 L 20 23" transform="translate(538 86)" fill="none" stroke="#A97B0D" stroke-width="2.8"/>
+  <path id="o31" d="M 3.5 38 L 3.5 46" transform="translate(538 86)" fill="none" stroke="#A97B0D" stroke-width="2.8"/>
+  <text id="o32" x="538" y="173.2" font-size="26.667" fill="#16232C" font-weight="400" text-anchor="middle">Research Gap</text>
+  <circle id="o33" cx="893" cy="78" r="42" fill="#FFFFFF" stroke="#8B6B00" stroke-width="4"/>
+  <path id="o34" d="M -41 -13 Q -38 -34 -18 -39" transform="translate(902 86)" fill="none" stroke="#F2D38B" stroke-width="4"/>
+  <path id="o35" d="M 21 22 L 53 54" transform="translate(902 86)" fill="none" stroke="#475E90" stroke-width="13"/>
+  <path id="o36" d="M 23 24 L 30 31" transform="translate(902 86)" fill="none" stroke="#A97B0D" stroke-width="14"/>
+  <path id="o37" d="M -24 -18 C -21 -37 11 -35 5 -14 C 3 -5 -8 -6 -8 5" transform="translate(902 86)" fill="none" stroke="#8B6B00" stroke-width="6"/>
+  <circle id="o38" cx="894" cy="104" r="3.7" fill="#8B6B00" stroke="none" stroke-width="0"/>
+  <text id="o39" x="902" y="175.04" font-size="32.000" fill="#754F09" font-weight="700" text-anchor="middle">Research Question</text>
+  <path id="o40" d="M -77 40 L -33 -24 L 8 40 Z" transform="translate(1250 86)" fill="#DCE4F4" stroke="#475E90" stroke-width="2.7"/>
+  <path id="o41" d="M -34 40 L 18 -36 L 73 40 Z" transform="translate(1250 86)" fill="#FFFFFF" stroke="#475E90" stroke-width="2.7"/>
+  <path id="o42" d="M 2 -12 L 18 -36 L 36 -11 L 22 -16 L 17 -8 L 11 -15 Z" transform="translate(1250 86)" fill="#DCE4F4" stroke="none" stroke-width="0"/>
+  <path id="o43" d="M -54 40 C -49 21 17 41 20 23 C 23 11 -8 19 -1 7 Q 6 -1 19 -1" transform="translate(1250 86)" fill="none" stroke="#A97B0D" stroke-width="3" stroke-dasharray="7 8"/>
+  <path id="o44" d="M 18 -35 L 18 -60 L 48 -54 L 18 -45 Z" transform="translate(1250 86)" fill="#F2D38B" stroke="#8B6B00" stroke-width="2"/>
+  <circle id="o45" cx="1197" cy="126" r="5" fill="#8B6B00" stroke="none" stroke-width="0"/>
+  <text id="o46" x="1250" y="173.2" font-size="26.667" fill="#16232C" font-weight="400" text-anchor="middle">Challenges</text>
+  <path id="o47" d="M -58 0 L -34 0 L -34 -30 L -14 -30 M -34 0 L -34 30 L -14 30" transform="translate(1250 399)" fill="none" stroke="#51657A" stroke-width="2.8"/>
+  <path id="o48" d="M 14 -30 L 34 -30 L 34 30 L 14 30 M 34 0 L 58 0" transform="translate(1250 399)" fill="none" stroke="#51657A" stroke-width="2.8"/>
+  <circle id="o49" cx="1185" cy="399" r="11" fill="#FFFFFF" stroke="#475E90" stroke-width="3"/>
+  <rect id="o50" x="1230" y="355" width="40" height="28" rx="5" fill="#DCE4F4" stroke="#475E90" stroke-width="2.8"/>
+  <rect id="o51" x="1230" y="415" width="40" height="28" rx="5" fill="#F8EED2" stroke="#8B6B00" stroke-width="2.8"/>
+  <circle id="o52" cx="1316" cy="399" r="11" fill="#6979AC" stroke="#475E90" stroke-width="2.5"/>
+  <circle id="o53" cx="1216" cy="399" r="4" fill="#475E90" stroke="none" stroke-width="0"/>
+  <circle id="o54" cx="1284" cy="399" r="4" fill="#475E90" stroke="none" stroke-width="0"/>
+  <text id="o55" x="1250" y="486.2" font-size="26.667" fill="#16232C" font-weight="400" text-anchor="middle">Proposed Framework</text>
+  <rect id="o56" x="839" y="354" width="54" height="90" rx="9" fill="#FFFFFF" stroke="#BBC5CD" stroke-width="2.3"/>
+  <path id="o57" d="M -36 -31 L -36 31" transform="translate(902 399)" fill="none" stroke="#475E90" stroke-width="3.4"/>
+  <circle id="o58" cx="866" cy="413" r="9.5" fill="#DCE4F4" stroke="#475E90" stroke-width="3.4"/>
+  <rect id="o59" x="911" y="354" width="54" height="90" rx="9" fill="#FFFFFF" stroke="#BBC5CD" stroke-width="2.3"/>
+  <path id="o60" d="M 36 -31 L 36 31" transform="translate(902 399)" fill="none" stroke="#8B6B00" stroke-width="3.4"/>
+  <circle id="o61" cx="938" cy="387" r="9.5" fill="#F2D38B" stroke="#8B6B00" stroke-width="3.4"/>
+  <text id="o62" x="902" y="486.2" font-size="26.667" fill="#16232C" font-weight="400" text-anchor="middle">Experiments</text>
+  <path id="o63" d="M -65 -44 L -65 41 L 70 41" transform="translate(538 399)" fill="none" stroke="#51657A" stroke-width="2.5"/>
+  <path id="o64" d="M -51 20 L -16 13 L 17 10 L 57 19" transform="translate(538 399)" fill="none" stroke="#6979AC" stroke-width="3.8"/>
+  <path id="o65" d="M -51 20 L -16 3 L 17 -12 L 57 -38" transform="translate(538 399)" fill="none" stroke="#8B6B00" stroke-width="3.8"/>
+  <path id="o66" d="M 57 -30 L 57 10" transform="translate(538 399)" fill="none" stroke="#8999AA" stroke-width="2.2" stroke-dasharray="7 8"/>
+  <circle id="o67" cx="522" cy="412" r="4.5" fill="#6979AC" stroke="none" stroke-width="0"/>
+  <circle id="o68" cx="555" cy="409" r="4.5" fill="#6979AC" stroke="none" stroke-width="0"/>
+  <circle id="o69" cx="595" cy="418" r="4.5" fill="#6979AC" stroke="none" stroke-width="0"/>
+  <circle id="o70" cx="487" cy="419" r="4.5" fill="#8B6B00" stroke="none" stroke-width="0"/>
+  <circle id="o71" cx="522" cy="402" r="4.5" fill="#8B6B00" stroke="none" stroke-width="0"/>
+  <circle id="o72" cx="555" cy="387" r="4.5" fill="#8B6B00" stroke="none" stroke-width="0"/>
+  <circle id="o73" cx="595" cy="361" r="4.5" fill="#8B6B00" stroke="none" stroke-width="0"/>
+  <circle id="o74" cx="595" cy="361" r="10" fill="none" stroke="#A97B0D" stroke-width="2.4"/>
+  <text id="o75" x="538" y="488.04" font-size="32.000" fill="#3F5687" font-weight="700" text-anchor="middle">Findings</text>
+  <path id="o76" d="M -3 -48 L -3 49" transform="translate(190 399)" fill="none" stroke="#475E90" stroke-width="5"/>
+  <path id="o77" d="M -30 49 L 24 49" transform="translate(190 399)" fill="none" stroke="#475E90" stroke-width="3.4"/>
+  <path id="o78" d="M -33 -36 L 46 -36 L 65 -20 L 46 -4 L -33 -4 Z" transform="translate(190 399)" fill="#F7EAC1" stroke="#8B6B00" stroke-width="2.6"/>
+  <path id="o79" d="M 28 5 L -49 5 L -67 20 L -49 35 L 28 35 Z" transform="translate(190 399)" fill="#DCE4F4" stroke="#475E90" stroke-width="2.6"/>
+  <path id="o80" d="M 1 -21 L 9 -14 L 23 -27" transform="translate(190 399)" fill="none" stroke="#8B6B00" stroke-width="3.6"/>
+  <text id="o81" x="190" y="486.2" font-size="26.667" fill="#16232C" font-weight="400" text-anchor="middle">Implications</text>
+  <path id="o82" transform="translate(299 86) rotate(0)" stroke="#16232C" stroke-width="3.1" d="M 0 0 H 110.43"/><path transform="translate(423 86) rotate(0)" fill="#16232C" d="M 0 0 L -14.57 -5.27 V 5.27 Z"/>
+  <path id="o83" transform="translate(646 86) rotate(0)" stroke="#16232C" stroke-width="3.1" d="M 0 0 H 55.43"/><path transform="translate(715 86) rotate(0)" fill="#16232C" d="M 0 0 L -14.57 -5.27 V 5.27 Z"/>
+  <path id="o84" transform="translate(1089 86) rotate(0)" stroke="#16232C" stroke-width="3.1" d="M 0 0 H 43.43"/><path transform="translate(1146 86) rotate(0)" fill="#16232C" d="M 0 0 L -14.57 -5.27 V 5.27 Z"/>
+  <path id="o85" transform="translate(1250 216) rotate(90)" stroke="#16232C" stroke-width="3.1" d="M 0 0 H 84.43"/><path transform="translate(1250 314) rotate(90)" fill="#16232C" d="M 0 0 L -14.57 -5.27 V 5.27 Z"/>
+  <path id="o86" transform="translate(1142 399) rotate(180)" stroke="#16232C" stroke-width="3.1" d="M 0 0 H 116.43"/><path transform="translate(1012 399) rotate(180)" fill="#16232C" d="M 0 0 L -14.57 -5.27 V 5.27 Z"/>
+  <path id="o87" transform="translate(794 399) rotate(180)" stroke="#16232C" stroke-width="3.1" d="M 0 0 H 55.43"/><path transform="translate(725 399) rotate(180)" fill="#16232C" d="M 0 0 L -14.57 -5.27 V 5.27 Z"/>
+  <path id="o88" transform="translate(351 399) rotate(180)" stroke="#16232C" stroke-width="3.1" d="M 0 0 H 43.43"/><path transform="translate(294 399) rotate(180)" fill="#16232C" d="M 0 0 L -14.57 -5.27 V 5.27 Z"/>
+  <path id="o89" transform="translate(190 314) rotate(-90)" stroke="#8B6B00" stroke-width="3.3" d="M 0 0 H 83.49"/><path transform="translate(190 216) rotate(-90)" fill="#8B6B00" d="M 0 0 L -15.51 -5.609999999999999 V 5.609999999999999 Z"/>
+  <text id="o90" x="330" y="272.28" font-size="24.000" fill="#8B6B00" font-weight="400" text-anchor="middle">Inform decisions</text>
+  <text id="o91" x="1113" y="272.28" font-size="24.000" fill="#51657A" font-weight="400" text-anchor="middle">Guide the design</text>
+  <path id="o92" d="M 538 314 L 538 291 Q 538 274 555 274 L 885 274 Q 902 274 902 257" transform="translate(0 0)" fill="none" stroke="#475E90" stroke-width="3.4"/>
+  <path id="o93" transform="translate(902 257) rotate(-90)" stroke="#475E90" stroke-width="3.4" d="M 0 0 H 26.02"/><path transform="translate(902 216) rotate(-90)" fill="#475E90" d="M 0 0 L -15.98 -5.779999999999999 V 5.779999999999999 Z"/>
+  <text id="o94" x="720" y="254.28" font-size="24.000" fill="#475E90" font-weight="400" text-anchor="middle">Answer the question</text>
+</svg>

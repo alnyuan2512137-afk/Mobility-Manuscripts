@@ -1,13 +1,32 @@
 ---
 name: mobility-manuscripts
 description: >-
-  Draft, critique, or revise engineering research papers, especially on intelligent vehicles, transportation systems, and wireless communications. Use for research motivation, section logic, contributions, literature synthesis, methods, equations, results prose, captions, terminology, scoped LaTeX revisions, and oral explanations. 支持用中文讨论英文论文的写作与修改，如梳理引言、重写综述、统一术语、解释公式、润色结果、标注修改和准备汇报。 Work from supplied material. Exclude running experiments, processing datasets, and auditing research records.
+  Draft, critique, or revise engineering research papers, especially on intelligent vehicles, transportation systems, and wireless communications. Organize the manuscript around a research question and connect the findings to the problem that motivated it. Use for section logic, contributions, literature synthesis, methods, equations, results prose, captions, terminology, scoped LaTeX revisions, and oral explanations. 支持用中文讨论英文论文的写作与修改，如梳理研究问题与全文论证闭环、重写综述、统一术语、解释公式、润色结果、标注修改和准备汇报。 Work from supplied material. Exclude running experiments, processing datasets, and auditing research records.
 license: MIT
 ---
 
 # Mobility Manuscripts
 
-Help a reader follow the research question from the problem that motivates it to the decision the findings can inform. Preserve the author's technical meaning and editing boundaries.
+Organize the paper around its **research question**. The findings should answer that question, and the implications should explain what the answer changes for the reader facing the original problem. Preserve the author's technical meaning and editing boundaries.
+
+## Follow the research question through the paper
+
+**Research Background → Research Gap → Research Question → Challenges → Proposed Framework → Experiments → Findings → Implications**
+
+Use these eight steps to trace the argument across sections. Keep the author's headings and paragraph structure unless asked to reorganize them. For a local edit, apply only the relevant connections.
+
+| Step | What the reader needs to understand |
+|---|---|
+| Research Background | What problem or decision matters, and to whom? |
+| Research Gap | What do existing approaches establish, and what uncertainty still affects that decision? |
+| Research Question | Which part of that uncertainty can this paper resolve? |
+| Challenges | What makes it difficult to answer the question? |
+| Proposed Framework | How does each design choice address a challenge? |
+| Experiments | Which comparison or observation in the supplied material bears on the question? |
+| Findings | What answer does the evidence support, and under which conditions? |
+| Implications | How does that answer change the original decision or the reader's understanding of the problem? |
+
+For a whole-paper review, read the question and the main finding together. If the question asks *when*, the finding should name a condition. If it asks *why*, a ranking alone leaves the explanation open. Then read the opening problem and the closing implication together. Identify who can use the answer and how. When a link is missing, point to the specific break and suggest the smallest supported repair.
 
 ## Start with the request
 
@@ -43,7 +62,7 @@ Read only the guide needed for the current task. Combine guides for requests tha
 
 ## Make the edit
 
-- For a substantial revision, identify the question, the answer supported by the text, and the job of each paragraph. Use that map internally unless asked to show the logic. For a local request, keep the edit local.
+- For a substantial revision, use the argument above to identify the job of each paragraph. Keep this outline internal unless the author requests a discussion of the logic.
 - Start a paragraph with the idea its reader needs. Supply a mechanism, comparison, or observation that makes the idea concrete. End when the paragraph has done its job. A transition should resolve a real jump in the argument.
 - Prefer direct academic English. Keep established technical phrases intact. Use a method as the subject for an operation, a measured quantity for a finding, and passive voice when the procedure deserves emphasis.
 - Retain conditions that change the meaning of a claim. Remove anticipated objections, promotional adjectives, and repeated explanations. Distinguish an observation from a proposed explanation.

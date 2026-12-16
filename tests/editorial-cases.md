@@ -120,3 +120,17 @@ Keep the subtraction order, load conditions, and units. If the missing definitio
 
 **Expected**  
 Explain the relation between the mass carried and the distance needed to stop. Carry over no definitions, abbreviations, symbols, or claims specific to the earlier manuscript.
+
+## 10. Close the argument
+
+**Draft**
+
+> An operator must decide when to add a relay. The introduction asks under which conditions a relay reduces delay. In the reported comparisons, the relay helped only when buildings obstructed the direct link. The conclusion says that the proposed design performs well.
+
+**Request**
+
+> 先找出研究问题、研究发现和实际决策之间缺了哪一层联系。只改结论，保留正文结构。
+
+**Expected**
+
+Explain that the closing sentence omits the condition that answers the question and gives the operator no basis for deployment. Revise only the conclusion. Keep the observation about obstructed links distinct from the recommendation to prioritize those links. Do not add eight section headings.

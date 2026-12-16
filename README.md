@@ -17,11 +17,32 @@
   <a href="LICENSE"><img src="assets/readme/license.svg" height="28" alt="MIT license"></a>
 </p>
 
-It helps authors explain why a question matters, organize the argument, and revise technical English without losing the meaning of an approved draft.
+**Mobility Manuscripts organizes an engineering paper around its research question.** It helps authors explain why the question matters, connect the proposed framework to the experiments, and show how the findings inform the decision that motivated the study.
 
 The examples draw on transportation, vehicles, and communications. The writing guidance also works for papers in other engineering fields. Give instructions in Chinese or English. The skill keeps the manuscript in its original language unless you request a change.
 
+## 🧭 How the research question shapes the paper
+
+<p align="center">
+  <img src="assets/readme/research-question.svg" width="100%" alt="Research Background → Research Gap → Research Question → Challenges → Proposed Framework → Experiments → Findings → Implications. The findings answer the research question. The implications inform the original decision.">
+</p>
+
+<p align="center"><a href="assets/readme/research-question.svg">SVG</a> &nbsp;·&nbsp; <a href="assets/readme/research-question.pptx">Editable PowerPoint</a></p>
+
+**Findings answer the research question.** In the scheduling example below, the question is when adaptive scheduling reduces delay. The comparison shows an improvement at peak load and no change at light load.
+
+**Implications return to the original problem.** If an engineer needs to choose a load for comparing the two schedulers, the peak-load test reveals the difference that the light-load test misses.
+
+The eight steps describe the argument across the paper. You can keep your existing headings and use the same approach to revise a single paragraph.
+
 ## ⚡ Try it
+
+```text
+$mobility-manuscripts
+Trace the research question through this draft. Which findings answer it?
+What do they change for the reader facing the original problem?
+Point out any missing links before revising the text.
+```
 
 ```text
 $mobility-manuscripts

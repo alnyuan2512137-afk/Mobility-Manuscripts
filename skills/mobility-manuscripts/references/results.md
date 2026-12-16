@@ -4,7 +4,7 @@ Write from the material supplied by the author. Keep this task focused on the ar
 
 ## Separate the setup from the findings
 
-A short opening can tell the reader what is evaluated and in what order. Use terms already introduced. Let the evaluation sequence reflect the research question without repeatedly announcing the connection.
+A short opening can tell the reader what is evaluated and in what order. For each reported experiment, identify the part of the research question it helps answer. Distinguish a comparison that supports a design choice from one that answers the main question. Use this distinction to decide how much space each finding deserves.
 
 - **Data and implementation.** Give the source, unit of the split, sample construction, and major evaluation settings in a natural order. Distinguish records, cases, runs, and participants when the draft does. Describe shared conditions once, then describe comparable settings in the same order. For example, give the inputs, systems tested, and conditions for each setting.
 - **Metrics.** Group measures by the quantity or system they describe. Name the property being evaluated before explaining how it is measured. Keep necessary units, thresholds, and references. Reserve formulas for definitions readers need to interpret the findings. A standard measure can often be introduced in a single sentence.
@@ -21,7 +21,7 @@ For a fictional scheduling example, average delay was 24 ms under fixed scheduli
 
 > The benefit of adaptive scheduling was concentrated at peak load. Mean delay fell from 24 to 16 ms during peak load and remained at 7 ms under light load. Peak-load tests therefore distinguish the two schedulers more clearly.
 
-The first sentence answers when the method helps. The last sentence is warranted if the paper concerns test selection. For a passage concerned solely with delay, omit it. A claim about the internal reason for the change would require information beyond the figures in this example.
+If the question is “When does adaptive scheduling reduce delay?”, the first sentence gives the answer. If the original decision is which load to use in a test, the last sentence explains the implication. Omit it for a passage concerned solely with delay. The delay values alone cannot establish why the scheduler behaves differently.
 
 ## Choose the argument that fits the evidence
 

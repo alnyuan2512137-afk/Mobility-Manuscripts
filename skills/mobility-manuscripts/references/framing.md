@@ -27,7 +27,7 @@ Start with the unresolved decision or problem. Explain the approach at the level
 
 ## Conclusion
 
-Open with the answer to the research question. Retain a short reminder of the enabling method when it clarifies what was achieved. Identify a condition under which the result changes or a useful distinction between applications. End with an actionable implication drawn from the existing findings.
+Open with the answer to the research question in the terms used in the introduction. Retain a short reminder of the enabling method when it clarifies what was achieved. Identify a condition under which the answer changes. Close by returning to the problem in the opening paragraph. Explain what a reader can now decide or understand, and keep the implication within the scope of the finding.
 
 **Illustrative closing**
 

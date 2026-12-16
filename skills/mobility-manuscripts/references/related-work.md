@@ -2,7 +2,7 @@
 
 ## Organize the review around an unresolved choice
 
-Give each subsection a question that helps explain the study. Decide what the reader needs to understand before the next subsection. Avoid imposing the same number of paragraphs on every topic.
+Use the research gap in the introduction to decide which comparisons belong in the review. Give each subsection a question that helps explain the study. End by identifying what remains unresolved for the reader facing the original problem.
 
 A useful sequence for a technical review is to establish the capability needed, compare how existing approaches supply it, then identify a remaining difficulty under the conditions of interest. For each paragraph, start with the idea under discussion. Group papers by what they establish. Name a method when its mechanism matters. End at the specific gap when the proposed solution is introduced later.
 
