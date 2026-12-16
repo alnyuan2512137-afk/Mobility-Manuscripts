@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mobility Manuscripts"
+  short_description: "Write and revise research papers in mobility engineering"
+  default_prompt: "Use $mobility-manuscripts to revise this engineering manuscript section for a clear argument and consistent terminology while preserving its technical meaning."

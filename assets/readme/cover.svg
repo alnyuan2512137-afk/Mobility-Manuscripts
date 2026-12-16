@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 268" width="1240" height="268" role="img" aria-labelledby="title desc">
+  <title id="title">Mobility Manuscripts</title>
+  <desc id="desc">Research writing. A fountain pen follows the path of a curve on a manuscript. Invoke $mobility-manuscripts.</desc>
+  <defs>
+    <linearGradient id="ink" x1="0" y1="0" x2="1" y2=".16">
+      <stop stop-color="#0c1c31"/><stop offset=".65" stop-color="#102e44"/><stop offset="1" stop-color="#114457"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#fffef6"/><stop offset="1" stop-color="#cbe7e9"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop stop-color="#bd7738"/><stop offset=".36" stop-color="#ffe0a2"/><stop offset="1" stop-color="#e79a45"/>
+    </linearGradient>
+    <linearGradient id="barrel" x1="0" x2="1" y1="0" y2="0">
+      <stop stop-color="#13475a"/><stop offset=".3" stop-color="#368793"/><stop offset=".64" stop-color="#186378"/><stop offset="1" stop-color="#0b344b"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M0 32V0H32" fill="none" stroke="#a0eadd" stroke-opacity=".14"/>
+      <circle r="1.8" fill="#b4fbea" fill-opacity=".32"/>
+    </pattern>
+    <linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset=".65" stop-color="white"/></linearGradient>
+    <mask id="grid-fade"><rect x="480" y="0" width="760" height="268" fill="url(#fade)"/></mask>
+    <clipPath id="frame"><rect width="1240" height="268" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1240" height="268" fill="url(#ink)"/>
+    <rect x="480" width="760" height="268" mask="url(#grid-fade)" fill="url(#grid)"/>
+    <g fill="none" stroke="#75cfc9" stroke-width="1" opacity=".28">
+      <path d="M470 302 C690 170 791 339 881 134 S1044 -55 1280 40"/>
+      <path d="M502 302 C702 181 804 318 889 137 S1058 -36 1280 59"/>
+      <path d="M534 302 C714 192 817 297 897 140 S1072 -17 1280 78"/>
+      <path d="M566 302 C726 203 830 276 905 143 S1086 2 1280 97"/>
+      <path d="M598 302 C738 214 843 255 913 146 S1100 21 1280 116"/>
+      <path d="M630 302 C750 225 856 234 921 149 S1114 40 1280 135"/>
+      <path d="M662 302 C762 236 869 213 929 152 S1128 59 1280 154"/>
+      <path d="M694 302 C774 247 882 192 937 155 S1142 78 1280 173"/>
+      <path d="M726 302 C786 258 895 171 945 158 S1156 97 1280 192"/>
+      <path d="M758 302 C798 269 908 150 953 161 S1170 116 1280 211"/>
+    </g>
+    <g fill="none" stroke-linecap="round">
+      <path d="M630 294C833 178 838 254 924 120S1130 34 1264 137" stroke="#6ad7ca" stroke-width="2" opacity=".9"/>
+      <path d="M725 294C869 253 836 122 1003 149S1171 242 1253 206" stroke="#ffc670" stroke-width="2" stroke-dasharray="5 7"/>
+      <circle cx="797" cy="221.1" r="6" fill="#0f2f45" stroke="#77e6d9" stroke-width="3"/>
+      <circle cx="1163" cy="70.2" r="5" fill="#0f364b" stroke="#77e6d9" stroke-width="3"/>
+    </g>
+    <!-- Manuscript and plot -->
+    <g transform="translate(966 138) rotate(-9)">
+      <rect x="-77" y="-89" width="156" height="190" rx="7" fill="#071b2d" opacity=".45" transform="rotate(15) translate(4 7)"/>
+      <rect x="-78" y="-95" width="156" height="190" rx="7" fill="#4d9aa6" stroke="#8ee4dc" stroke-width="1.4" transform="rotate(15)"/>
+      <rect x="-77" y="-96" width="156" height="192" rx="7" fill="#a7d8d8" stroke="#c7eeee" stroke-width="1.4" transform="rotate(7)"/>
+      <path d="M-74-99H53L81-71V93Q81 99 75 99H-74Q-81 99-81 92V-92Q-81-99-74-99Z" fill="url(#paper)" stroke="#f6ffff" stroke-width="2"/>
+      <path d="M53-99V-77Q53-71 59-71H81Z" fill="#8ec2cc"/>
+      <g stroke-linecap="round">
+        <path d="M-59-73H23M-59-60H-9" stroke="#143c52" stroke-width="6.5"/>
+        <path d="M-59-39H57M-59-29H36M-59-19H49M-59 65H56M-59 76H24" stroke="#91b3bc" stroke-width="3.5"/>
+        <path d="M-57-1V47H57" fill="none" stroke="#678d99" stroke-width="2.2"/>
+        <path d="M-49 36C-32 34-31 10-12 18S10 33 27 12L44 0" fill="none" stroke="#177986" stroke-width="4.2"/>
+        <circle cx="-12" cy="18" r="4.4" fill="#177986"/>
+        <path d="M-49 26L-19 35L1 20L21 24L46 12" fill="none" stroke="#dc8c3a" stroke-width="2.8" stroke-dasharray="4 5"/>
+      </g>
+    </g>
+    <!-- Fountain pen -->
+    <g transform="translate(1009 131) rotate(48)" stroke-linejoin="round">
+      <path d="M0 1L-14-38L-10-55H10L14-38Z" fill="url(#metal)" stroke="#674422" stroke-width="1.6"/>
+      <path d="M0-2V-30" stroke="#573e2b" stroke-width="1.8"/><circle cy="-29" r="3.1" fill="#46392d"/>
+      <path d="M-13-53L-17-144Q-17-161 0-161T17-144L13-53Z" fill="url(#barrel)" stroke="#91dcd6" stroke-width="1.5"/>
+      <rect x="-16" y="-63" width="32" height="10" rx="2.3" fill="url(#metal)"/>
+      <rect x="-17.7" y="-131" width="35.4" height="6" rx="1.5" fill="url(#metal)"/>
+      <path d="M-7-145V-93" stroke="#fed892" stroke-width="3.5" stroke-linecap="round"/>
+      <circle cx="-7" cy="-93" r="3" fill="#fed892"/>
+    </g>
+    <!-- Wordmark -->
+    <g transform="translate(58 42)">
+      <path d="M0 12H45" stroke="#f6bc73" stroke-width="3"/>
+      <text x="60" y="18" fill="#96e1d7" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="3.8">RESEARCH WRITING</text>
+    </g>
+    <text x="52" y="151" fill="#fffaf0" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="81" letter-spacing="-2">Mobility <tspan dx="9" font-style="italic" fill="#a5ecdf">Manuscripts</tspan></text>
+    <path d="M60 197l8 8-8 8m15 0h10" fill="none" stroke="#f6bc73" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.8"/>
+    <text x="100" y="213" fill="#dbe7ef" font-family="Consolas, 'Liberation Mono', monospace" font-size="24" letter-spacing=".4">$mobility-manuscripts</text>
+  </g>
+</svg>

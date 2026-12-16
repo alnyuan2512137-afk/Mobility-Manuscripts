@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 32" width="150" height="32" role="img" aria-label="技能入口">
+  <rect x=".5" y=".5" width="149" height="31" rx="6" fill="#e9f3f1" stroke="#9dc5c0"/>
+  <g transform="translate(30 7) scale(.75)" fill="none" stroke="#255d5f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Zm0 0v6h6M8 12h8M8 16h6"/></g>
+  <text x="88" y="21.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="600" letter-spacing="1" text-anchor="middle" fill="#255d5f">技能入口</text>
+</svg>

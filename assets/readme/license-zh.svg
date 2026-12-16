@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 32" width="150" height="32" role="img" aria-label="MIT 许可">
+  <rect x=".5" y=".5" width="149" height="31" rx="6" fill="#fdf1dc" stroke="#e9c68c"/>
+  <g transform="translate(30 7) scale(.75)" fill="none" stroke="#774816" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3V21M6 21h12M3 7l9-2 9 2M5.5 7 2 15h7L5.5 7Zm13 0L15 15h7l-3.5-8ZM2 15q3.5 5 7 0m6 0q3.5 5 7 0"/></g>
+  <text x="88" y="21.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="600" letter-spacing="1" text-anchor="middle" fill="#774816">MIT 许可</text>
+</svg>

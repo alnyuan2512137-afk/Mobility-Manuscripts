@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 32" width="150" height="32" role="img" aria-label="快速安装">
+  <rect x=".5" y=".5" width="149" height="31" rx="6" fill="#e4f4ed" stroke="#93cbbd"/>
+  <g transform="translate(30 7) scale(.75)" fill="none" stroke="#146452" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M3 15v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4"/></g>
+  <text x="88" y="21.2" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="600" letter-spacing="1" text-anchor="middle" fill="#146452">快速安装</text>
+</svg>
