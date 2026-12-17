@@ -1,0 +1,247 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 918" width="1680" height="918" font-family="Times New Roman, Liberation Serif, Times, serif" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="title desc">
+<title id="title">An illustrative model for forecasting arrival time</title>
+<desc id="desc">Two streams encode recent bus movement and the remaining route. A motion query weights three route segments. Their weighted sum and the motion representation predict arrival time. The training target is not a live input. During operation the same bus is observed after another ten seconds if waiting continues.</desc>
+<rect x="0" y="0" width="1680" height="918" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<g id="input-observations">
+<rect x="14" y="9" width="11" height="31" rx="0" fill="#926A04" stroke="none" stroke-width="0"/><text x="36" y="36" font-size="34" fill="#14232D" text-anchor="start" font-weight="700">(a) Information at each update</text>
+<rect x="14" y="56" width="603" height="511" rx="12" fill="#FFFFFF" stroke="#14232D" stroke-width="2.7"/>
+<text x="179" y="104" font-size="29" fill="#3F5889" text-anchor="middle" font-weight="700">Position history</text>
+<text x="467" y="104" font-size="28" fill="#14232D" text-anchor="middle" font-weight="700">Motion samples</text>
+<g transform="translate(36 128) scale(1)">
+<rect x="0" y="0" width="285" height="142" rx="8" fill="#F7F9FC" stroke="none" stroke-width="0"/>
+<rect x="6" y="6" width="130.5" height="130" rx="5" fill="#E9EEF4" stroke="none" stroke-width="0"/>
+<rect x="148.5" y="6" width="130.5" height="130" rx="5" fill="#E2ECE9" stroke="none" stroke-width="0"/>
+<circle cx="174.5" cy="77" r="10" fill="#C5DBD4" stroke="none" stroke-width="0"/>
+<circle cx="195.5" cy="65" r="10" fill="#C5DBD4" stroke="none" stroke-width="0"/>
+<circle cx="216.5" cy="77" r="10" fill="#C5DBD4" stroke="none" stroke-width="0"/>
+<path d="M10 111H90 Q116 111 129 84L138 65Q145 50 172 50H273" fill="none" stroke="#FFFFFF" stroke-width="16"/><path d="M10 111H90 Q116 111 129 84L138 65Q145 50 172 50H273" fill="none" stroke="#3F5889" stroke-width="6"/>
+<circle cx="28" cy="111" r="7" fill="#FFFFFF" stroke="#3F5889" stroke-width="3"/>
+<circle cx="90" cy="111" r="7" fill="#FFFFFF" stroke="#3F5889" stroke-width="3"/>
+<circle cx="158" cy="52" r="7" fill="#FFFFFF" stroke="#3F5889" stroke-width="3"/>
+<g transform="translate(230 35) scale(0.52)">
+<rect x="-48" y="-40" width="62" height="9" rx="3" fill="#FFFFFF" stroke="#926A04" stroke-width="2.7"/>
+<path d="M-68 17V-21 Q-68 -32 -57 -32H47 Q56 -32 60 -22 L70 0 V19 Q70 26 63 26 H-61 Q-68 26 -68 17Z" fill="#FFF3CF" stroke="#926A04" stroke-width="3"/>
+<path d="M-60 -23 H50 L59 -3 H-60 Z" fill="#FFFFFF" stroke="#926A04" stroke-width="2.4"/>
+<path d="M-38 -23V-3M-16 -23V-3M6 -23V-3M41 -23V-3" fill="none" stroke="#926A04" stroke-width="2.2"/>
+<path d="M-66 8H68" fill="none" stroke="#C59625" stroke-width="5"/>
+<rect x="17" y="-23" width="20" height="48" rx="1" fill="#FFFFFF" stroke="#926A04" stroke-width="2.5"/>
+<path d="M27 -23L27 25" fill="none" stroke="#926A04" stroke-width="1.7"/>
+<rect x="60" y="13" width="9" height="6" rx="2" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<circle cx="-43" cy="26" r="10.5" fill="#FFFFFF" stroke="#14232D" stroke-width="3.5"/><circle cx="-43" cy="26" r="4" fill="#926A04" stroke="none" stroke-width="0"/>
+<circle cx="48" cy="26" r="10.5" fill="#FFFFFF" stroke="#14232D" stroke-width="3.5"/><circle cx="48" cy="26" r="4" fill="#926A04" stroke="none" stroke-width="0"/>
+</g>
+<circle cx="230" cy="51" r="6" fill="#3F5889" stroke="#FFFFFF" stroke-width="1.5"/>
+</g>
+<path d="M333 200 L355 200" fill="none" stroke="#14232D" stroke-width="3"/><path d="M367 200 L354 205.59 L354 194.41 Z" fill="#14232D" stroke="none" stroke-width="0"/>
+<rect x="384" y="145" width="30" height="30" rx="2" fill="#D4DEEF" stroke="none" stroke-width="0"/>
+<rect x="419" y="145" width="30" height="30" rx="2" fill="#849BC7" stroke="none" stroke-width="0"/>
+<rect x="454" y="145" width="30" height="30" rx="2" fill="#3F5889" stroke="none" stroke-width="0"/>
+<rect x="489" y="145" width="30" height="30" rx="2" fill="#A8BADC" stroke="none" stroke-width="0"/>
+<rect x="384" y="180" width="30" height="30" rx="2" fill="#849BC7" stroke="none" stroke-width="0"/>
+<rect x="419" y="180" width="30" height="30" rx="2" fill="#D4DEEF" stroke="none" stroke-width="0"/>
+<rect x="454" y="180" width="30" height="30" rx="2" fill="#5E78AB" stroke="none" stroke-width="0"/>
+<rect x="489" y="180" width="30" height="30" rx="2" fill="#A8BADC" stroke="none" stroke-width="0"/>
+<rect x="384" y="215" width="30" height="30" rx="2" fill="#A8BADC" stroke="none" stroke-width="0"/>
+<rect x="419" y="215" width="30" height="30" rx="2" fill="#D4DEEF" stroke="none" stroke-width="0"/>
+<rect x="454" y="215" width="30" height="30" rx="2" fill="#3F5889" stroke="none" stroke-width="0"/>
+<rect x="489" y="215" width="30" height="30" rx="2" fill="#5E78AB" stroke="none" stroke-width="0"/>
+<text x="451" y="277" font-size="23" fill="#526478" text-anchor="middle">Time steps</text>
+<text x="181" y="301" font-size="25" fill="#3F5889" text-anchor="middle" font-weight="700">Last 30 s</text>
+<path d="M36 317L594 317" fill="none" stroke="#A3B1C5" stroke-width="1.7"/>
+<text x="181" y="357" font-size="29" fill="#926A04" text-anchor="middle" font-weight="700">Remaining route</text>
+<text x="469" y="357" font-size="28" fill="#14232D" text-anchor="middle" font-weight="700">Segment inputs</text>
+<g transform="translate(36 378) scale(1)">
+<rect x="0" y="0" width="285" height="134" rx="8" fill="#F7F9FC" stroke="none" stroke-width="0"/>
+<rect x="6" y="6" width="130.5" height="122" rx="5" fill="#E9EEF4" stroke="none" stroke-width="0"/>
+<rect x="15" y="15" width="112.5" height="56.120000000000005" rx="4" fill="#DDE5EF" stroke="none" stroke-width="0"/>
+<rect x="15" y="85.3" width="78.3" height="24.400000000000002" rx="2" fill="#DDE5EF" stroke="none" stroke-width="0"/>
+<rect x="148.5" y="6" width="130.5" height="122" rx="5" fill="#E9EEF4" stroke="none" stroke-width="0"/>
+<path d="M20 101H101L175 66H264" fill="none" stroke="#FFFFFF" stroke-width="16"/><path d="M20 101H101L175 66H264" fill="none" stroke="#B68A27" stroke-width="6"/>
+<circle cx="20" cy="101" r="6" fill="#FFFFFF" stroke="#926A04" stroke-width="3"/>
+<circle cx="101" cy="101" r="6" fill="#FFFFFF" stroke="#926A04" stroke-width="3"/>
+<circle cx="175" cy="66" r="6" fill="#FFFFFF" stroke="#926A04" stroke-width="3"/>
+<circle cx="264" cy="66" r="6" fill="#FFFFFF" stroke="#926A04" stroke-width="3"/>
+<g transform="translate(38 78) scale(0.45)">
+<rect x="-48" y="-40" width="62" height="9" rx="3" fill="#FFFFFF" stroke="#926A04" stroke-width="2.7"/>
+<path d="M-68 17V-21 Q-68 -32 -57 -32H47 Q56 -32 60 -22 L70 0 V19 Q70 26 63 26 H-61 Q-68 26 -68 17Z" fill="#FFF3CF" stroke="#926A04" stroke-width="3"/>
+<path d="M-60 -23 H50 L59 -3 H-60 Z" fill="#FFFFFF" stroke="#926A04" stroke-width="2.4"/>
+<path d="M-38 -23V-3M-16 -23V-3M6 -23V-3M41 -23V-3" fill="none" stroke="#926A04" stroke-width="2.2"/>
+<path d="M-66 8H68" fill="none" stroke="#C59625" stroke-width="5"/>
+<rect x="17" y="-23" width="20" height="48" rx="1" fill="#FFFFFF" stroke="#926A04" stroke-width="2.5"/>
+<path d="M27 -23L27 25" fill="none" stroke="#926A04" stroke-width="1.7"/>
+<rect x="60" y="13" width="9" height="6" rx="2" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<circle cx="-43" cy="26" r="10.5" fill="#FFFFFF" stroke="#14232D" stroke-width="3.5"/><circle cx="-43" cy="26" r="4" fill="#926A04" stroke="none" stroke-width="0"/>
+<circle cx="48" cy="26" r="10.5" fill="#FFFFFF" stroke="#14232D" stroke-width="3.5"/><circle cx="48" cy="26" r="4" fill="#926A04" stroke="none" stroke-width="0"/>
+</g>
+<g transform="translate(264 41) scale(0.62)">
+<path d="M0 35V-23 M-13 35H13" fill="none" stroke="#14232D" stroke-width="3.5"/>
+<rect x="-22" y="-51" width="44" height="40" rx="6" fill="#FFFFFF" stroke="#14232D" stroke-width="2.6"/>
+<rect x="-14" y="-44" width="28" height="24" rx="4" fill="#3F5889" stroke="none" stroke-width="0"/>
+<rect x="-10" y="-40" width="20" height="9" rx="1" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<path d="M-10 -25h2M8 -25h2" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+</g>
+<text paint-order="stroke" stroke="#FFFFFF" stroke-width="7" x="81" y="76" font-size="21" fill="#926A04" text-anchor="middle" font-weight="700">1</text>
+<text paint-order="stroke" stroke="#FFFFFF" stroke-width="7" x="130" y="55" font-size="21" fill="#926A04" text-anchor="middle" font-weight="700">2</text>
+<text paint-order="stroke" stroke="#FFFFFF" stroke-width="7" x="215" y="42" font-size="21" fill="#926A04" text-anchor="middle" font-weight="700">3</text>
+</g>
+<path d="M332 448 L356 448" fill="none" stroke="#14232D" stroke-width="3"/><path d="M368 448 L355 453.59 L355 442.41 Z" fill="#14232D" stroke="none" stroke-width="0"/>
+<rect x="387" y="399" width="35" height="35" rx="2" fill="#FBEAC0" stroke="none" stroke-width="0"/>
+<rect x="428" y="399" width="35" height="35" rx="2" fill="#DBAF42" stroke="none" stroke-width="0"/>
+<rect x="469" y="399" width="35" height="35" rx="2" fill="#8C6707" stroke="none" stroke-width="0"/>
+<rect x="387" y="440" width="35" height="35" rx="2" fill="#DBAF42" stroke="none" stroke-width="0"/>
+<rect x="428" y="440" width="35" height="35" rx="2" fill="#FBEAC0" stroke="none" stroke-width="0"/>
+<rect x="469" y="440" width="35" height="35" rx="2" fill="#B68A27" stroke="none" stroke-width="0"/>
+<rect x="387" y="481" width="35" height="35" rx="2" fill="#F6D577" stroke="none" stroke-width="0"/>
+<rect x="428" y="481" width="35" height="35" rx="2" fill="#FBEAC0" stroke="none" stroke-width="0"/>
+<rect x="469" y="481" width="35" height="35" rx="2" fill="#8C6707" stroke="none" stroke-width="0"/>
+<text x="181" y="542" font-size="25" fill="#926A04" text-anchor="middle" font-weight="700">Next 3 segments</text>
+<text x="446" y="542" font-size="23" fill="#526478" text-anchor="middle">Route features</text>
+</g>
+<g id="interaction">
+<rect x="651" y="9" width="11" height="31" rx="0" fill="#926A04" stroke="none" stroke-width="0"/><text x="673" y="36" font-size="34" fill="#14232D" text-anchor="start" font-weight="700">(b) Motion and route interaction</text>
+<rect x="651" y="56" width="1015" height="511" rx="12" fill="#FFFFFF" stroke="#14232D" stroke-width="2.7"/>
+<text x="804" y="109" font-size="28" fill="#3F5889" text-anchor="middle" font-weight="700">Motion encoder</text>
+<g transform="translate(802 195) scale(1)">
+<rect x="-99" y="-45" width="198" height="90" rx="10" fill="#EDF3FB" stroke="#3F5889" stroke-width="2.4"/>
+<circle cx="-64" cy="6" r="15" fill="#FFFFFF" stroke="#3F5889" stroke-width="2.7"/><path d="M-74 -7q-12 -29 16 -22 q16 5 7 25" fill="none" stroke="#3F5889" stroke-width="2.6"/><path d="M-57 -11l5 9 8 -7Z" fill="#3F5889" stroke="none" stroke-width="0"/>
+<circle cx="0" cy="6" r="15" fill="#FFFFFF" stroke="#3F5889" stroke-width="2.7"/><path d="M-10 -7q-12 -29 16 -22 q16 5 7 25" fill="none" stroke="#3F5889" stroke-width="2.6"/><path d="M7 -11l5 9 8 -7Z" fill="#3F5889" stroke="none" stroke-width="0"/>
+<circle cx="64" cy="6" r="15" fill="#FFFFFF" stroke="#3F5889" stroke-width="2.7"/><path d="M54 -7q-12 -29 16 -22 q16 5 7 25" fill="none" stroke="#3F5889" stroke-width="2.6"/><path d="M71 -11l5 9 8 -7Z" fill="#3F5889" stroke="none" stroke-width="0"/>
+<path d="M-49 6 L-31 6" fill="none" stroke="#3F5889" stroke-width="2.8"/><path d="M-21 6 L-32 10.73 L-32 1.2700000000000005 Z" fill="#3F5889" stroke="none" stroke-width="0"/>
+<path d="M15 6 L33 6" fill="none" stroke="#3F5889" stroke-width="2.8"/><path d="M43 6 L32 10.73 L32 1.2700000000000005 Z" fill="#3F5889" stroke="none" stroke-width="0"/>
+</g>
+<path d="M527 195 L679 195" fill="none" stroke="#14232D" stroke-width="3"/><path d="M691 195 L678 200.59 L678 189.41 Z" fill="#14232D" stroke="none" stroke-width="0"/>
+<text x="804" y="357" font-size="28" fill="#926A04" text-anchor="middle" font-weight="700">Route encoder</text>
+<g transform="translate(802 451) scale(1)">
+<rect x="-99" y="-45" width="198" height="90" rx="10" fill="#FFF8E2" stroke="#926A04" stroke-width="2.4"/>
+<circle cx="-64" cy="-24" r="6.5" fill="#FFFFFF" stroke="#926A04" stroke-width="2.5"/><path d="M-56 -24L-32 -24" fill="none" stroke="#926A04" stroke-width="2.3"/><rect x="-32" y="-31" width="53" height="14" rx="2" fill="#FFFFFF" stroke="#926A04" stroke-width="2"/><path d="M22 -24 L45 -24" fill="none" stroke="#926A04" stroke-width="2.3"/><path d="M54 -24 L44 -19.7 L44 -28.3 Z" fill="#926A04" stroke="none" stroke-width="0"/><rect x="58" y="-31" width="14" height="14" rx="2" fill="#EEC85F" stroke="#926A04" stroke-width="1.7"/>
+<circle cx="-64" cy="0" r="6.5" fill="#FFFFFF" stroke="#926A04" stroke-width="2.5"/><path d="M-56 0L-32 0" fill="none" stroke="#926A04" stroke-width="2.3"/><rect x="-32" y="-7" width="53" height="14" rx="2" fill="#FFFFFF" stroke="#926A04" stroke-width="2"/><path d="M22 0 L45 0" fill="none" stroke="#926A04" stroke-width="2.3"/><path d="M54 0 L44 4.3 L44 -4.3 Z" fill="#926A04" stroke="none" stroke-width="0"/><rect x="58" y="-7" width="14" height="14" rx="2" fill="#EEC85F" stroke="#926A04" stroke-width="1.7"/>
+<circle cx="-64" cy="24" r="6.5" fill="#FFFFFF" stroke="#926A04" stroke-width="2.5"/><path d="M-56 24L-32 24" fill="none" stroke="#926A04" stroke-width="2.3"/><rect x="-32" y="17" width="53" height="14" rx="2" fill="#FFFFFF" stroke="#926A04" stroke-width="2"/><path d="M22 24 L45 24" fill="none" stroke="#926A04" stroke-width="2.3"/><path d="M54 24 L44 28.3 L44 19.7 Z" fill="#926A04" stroke="none" stroke-width="0"/><rect x="58" y="17" width="14" height="14" rx="2" fill="#EEC85F" stroke="#926A04" stroke-width="1.7"/>
+</g>
+<path d="M514 451 L679 451" fill="none" stroke="#14232D" stroke-width="3"/><path d="M691 451 L678 456.59 L678 445.41 Z" fill="#14232D" stroke="none" stroke-width="0"/>
+<path d="M912 195 L967 195" fill="none" stroke="#14232D" stroke-width="3"/><path d="M979 195 L966 200.59 L966 189.41 Z" fill="#14232D" stroke="none" stroke-width="0"/>
+<rect x="994" y="176" width="32" height="38" rx="3" fill="#D4DEEF" stroke="none" stroke-width="0"/><rect x="1030" y="176" width="32" height="38" rx="3" fill="#849BC7" stroke="none" stroke-width="0"/><rect x="1066" y="176" width="32" height="38" rx="3" fill="#3F5889" stroke="none" stroke-width="0"/><rect x="1102" y="176" width="32" height="38" rx="3" fill="#A8BADC" stroke="none" stroke-width="0"/><rect x="1138" y="176" width="32" height="38" rx="3" fill="#5E78AB" stroke="none" stroke-width="0"/>
+<text x="1083" y="137" font-size="27" fill="#3F5889" text-anchor="middle" font-weight="700">Motion vector</text>
+<path d="M913 451 L961 451" fill="none" stroke="#14232D" stroke-width="3"/><path d="M973 451 L960 456.59 L960 445.41 Z" fill="#14232D" stroke="none" stroke-width="0"/>
+<text x="1091" y="357" font-size="27" fill="#926A04" text-anchor="middle" font-weight="700">Segment vectors</text>
+<text x="990" y="411" font-size="25" fill="#926A04" text-anchor="middle" font-weight="700">1</text><rect x="1011" y="385" width="29" height="34" rx="3" fill="#FBEAC0" stroke="none" stroke-width="0"/><rect x="1044" y="385" width="29" height="34" rx="3" fill="#DBAF42" stroke="none" stroke-width="0"/><rect x="1077" y="385" width="29" height="34" rx="3" fill="#8C6707" stroke="none" stroke-width="0"/><rect x="1110" y="385" width="29" height="34" rx="3" fill="#F6D577" stroke="none" stroke-width="0"/><rect x="1143" y="385" width="29" height="34" rx="3" fill="#B68A27" stroke="none" stroke-width="0"/>
+<text x="990" y="459" font-size="25" fill="#926A04" text-anchor="middle" font-weight="700">2</text><rect x="1011" y="433" width="29" height="34" rx="3" fill="#B68A27" stroke="none" stroke-width="0"/><rect x="1044" y="433" width="29" height="34" rx="3" fill="#FBEAC0" stroke="none" stroke-width="0"/><rect x="1077" y="433" width="29" height="34" rx="3" fill="#DBAF42" stroke="none" stroke-width="0"/><rect x="1110" y="433" width="29" height="34" rx="3" fill="#8C6707" stroke="none" stroke-width="0"/><rect x="1143" y="433" width="29" height="34" rx="3" fill="#F6D577" stroke="none" stroke-width="0"/>
+<text x="990" y="507" font-size="25" fill="#926A04" text-anchor="middle" font-weight="700">3</text><rect x="1011" y="481" width="29" height="34" rx="3" fill="#F6D577" stroke="none" stroke-width="0"/><rect x="1044" y="481" width="29" height="34" rx="3" fill="#B68A27" stroke="none" stroke-width="0"/><rect x="1077" y="481" width="29" height="34" rx="3" fill="#FBEAC0" stroke="none" stroke-width="0"/><rect x="1110" y="481" width="29" height="34" rx="3" fill="#DBAF42" stroke="none" stroke-width="0"/><rect x="1143" y="481" width="29" height="34" rx="3" fill="#8C6707" stroke="none" stroke-width="0"/>
+<path d="M1210 87L1210 539" fill="none" stroke="#D3DAE4" stroke-width="1.5"/>
+<text x="1439" y="106" font-size="31" fill="#14232D" text-anchor="middle" font-weight="700">Route attention</text>
+<text x="1439" y="144" font-size="25" fill="#526478" text-anchor="middle">Which segments matter now?</text>
+<path d="M1180 195 L1316 195 L1316 293" fill="none" stroke="#3F5889" stroke-width="3.1"/><path d="M1316 305 L1310.41 292 L1321.59 292 Z" fill="#3F5889" stroke="none" stroke-width="0"/>
+<text x="1342" y="204" font-size="25" fill="#3F5889" text-anchor="start">Query</text>
+<path d="M1180 402H1227 Q1256 402 1306 350" fill="none" stroke="#926A04" stroke-width="2.7"/><circle cx="1317" cy="350" r="7" fill="#FFF3CF" stroke="#926A04" stroke-width="2.6"/>
+<path d="M1180 450H1227 Q1267 450 1306 371" fill="none" stroke="#926A04" stroke-width="2.7"/><circle cx="1317" cy="371" r="7" fill="#FFF3CF" stroke="#926A04" stroke-width="2.6"/>
+<path d="M1180 498H1227 Q1278 498 1306 392" fill="none" stroke="#926A04" stroke-width="2.7"/><circle cx="1317" cy="392" r="7" fill="#FFF3CF" stroke="#926A04" stroke-width="2.6"/>
+<rect x="1292" y="312" width="49" height="107" rx="7" fill="none" stroke="#926A04" stroke-width="2"/>
+<path d="M1341 350 Q1427 350 1501 308" fill="none" stroke="#DDC17D" stroke-width="3"/>
+<path d="M1341 371 Q1427 371 1501 308" fill="none" stroke="#AE8218" stroke-width="8"/>
+<path d="M1341 392 Q1427 392 1501 308" fill="none" stroke="#DDC17D" stroke-width="4"/>
+<circle cx="1506" cy="307" r="16" fill="#FFF3CF" stroke="#926A04" stroke-width="2.8"/>
+<text x="1506" y="315" font-size="23" fill="#926A04" text-anchor="middle" font-weight="700">Σ</text>
+<text x="1420" y="269" font-size="25" fill="#926A04" text-anchor="middle" font-weight="700">Weights</text>
+<path d="M1525 307 L1541 307" fill="none" stroke="#926A04" stroke-width="2.8"/><path d="M1551 307 L1540 311.73 L1540 302.27 Z" fill="#926A04" stroke="none" stroke-width="0"/>
+<rect x="1565" y="213" width="43" height="32" rx="3" fill="#F6D577" stroke="none" stroke-width="0"/>
+<rect x="1565" y="251" width="43" height="32" rx="3" fill="#B68A27" stroke="none" stroke-width="0"/>
+<rect x="1565" y="289" width="43" height="32" rx="3" fill="#DBAF42" stroke="none" stroke-width="0"/>
+<rect x="1565" y="327" width="43" height="32" rx="3" fill="#FBEAC0" stroke="none" stroke-width="0"/>
+<rect x="1565" y="365" width="43" height="32" rx="3" fill="#8C6707" stroke="none" stroke-width="0"/>
+<text x="1464" y="454" font-size="26" fill="#926A04" text-anchor="middle" font-weight="700">Weighted route vector</text>
+<text x="1084" y="263" font-size="24" fill="#526478" text-anchor="middle">Also used in (c)</text>
+<path d="M1305 480L1622 480" fill="none" stroke="#A3B1C5" stroke-width="1.5"/>
+<text x="1463" y="523" font-size="24" fill="#526478" text-anchor="middle">Line width indicates weight</text>
+</g>
+<g id="forecast-and-feedback">
+<rect x="14" y="589" width="11" height="31" rx="0" fill="#926A04" stroke="none" stroke-width="0"/><text x="36" y="616" font-size="34" fill="#14232D" text-anchor="start" font-weight="700">(c) From arrival estimates to holding decisions</text>
+<rect x="14" y="636" width="1652" height="267" rx="12" fill="#FFFFFF" stroke="#14232D" stroke-width="2.7"/>
+<text x="174" y="690" font-size="28" fill="#14232D" text-anchor="middle" font-weight="700">Joint features</text>
+<rect x="59" y="747" width="19" height="48" rx="3" fill="#D4DEEF" stroke="none" stroke-width="0"/><rect x="81" y="747" width="19" height="48" rx="3" fill="#849BC7" stroke="none" stroke-width="0"/><rect x="103" y="747" width="19" height="48" rx="3" fill="#3F5889" stroke="none" stroke-width="0"/><rect x="125" y="747" width="19" height="48" rx="3" fill="#A8BADC" stroke="none" stroke-width="0"/><rect x="147" y="747" width="19" height="48" rx="3" fill="#5E78AB" stroke="none" stroke-width="0"/>
+<rect x="173" y="747" width="19" height="48" rx="3" fill="#F6D577" stroke="none" stroke-width="0"/><rect x="195" y="747" width="19" height="48" rx="3" fill="#B68A27" stroke="none" stroke-width="0"/><rect x="217" y="747" width="19" height="48" rx="3" fill="#DBAF42" stroke="none" stroke-width="0"/><rect x="239" y="747" width="19" height="48" rx="3" fill="#FBEAC0" stroke="none" stroke-width="0"/><rect x="261" y="747" width="19" height="48" rx="3" fill="#8C6707" stroke="none" stroke-width="0"/>
+<text x="110" y="841" font-size="25" fill="#3F5889" text-anchor="middle" font-weight="700">Motion</text>
+<text x="228" y="841" font-size="25" fill="#926A04" text-anchor="middle" font-weight="700">Route</text>
+<path d="M300 771 L338 771" fill="none" stroke="#14232D" stroke-width="3"/><path d="M350 771 L337 776.59 L337 765.41 Z" fill="#14232D" stroke="none" stroke-width="0"/>
+<text x="479" y="690" font-size="28" fill="#14232D" text-anchor="middle" font-weight="700">Regression head</text>
+<path d="M382 724L467 741" fill="none" stroke="#A3B1C5" stroke-width="2"/>
+<path d="M382 724L467 774" fill="none" stroke="#A3B1C5" stroke-width="2"/>
+<path d="M382 724L467 807" fill="none" stroke="#A3B1C5" stroke-width="2"/>
+<path d="M382 757L467 741" fill="none" stroke="#A3B1C5" stroke-width="2"/>
+<path d="M382 757L467 774" fill="none" stroke="#A3B1C5" stroke-width="2"/>
+<path d="M382 757L467 807" fill="none" stroke="#A3B1C5" stroke-width="2"/>
+<path d="M382 790L467 741" fill="none" stroke="#A3B1C5" stroke-width="2"/>
+<path d="M382 790L467 774" fill="none" stroke="#A3B1C5" stroke-width="2"/>
+<path d="M382 790L467 807" fill="none" stroke="#A3B1C5" stroke-width="2"/>
+<path d="M382 823L467 741" fill="none" stroke="#A3B1C5" stroke-width="2"/>
+<path d="M382 823L467 774" fill="none" stroke="#A3B1C5" stroke-width="2"/>
+<path d="M382 823L467 807" fill="none" stroke="#A3B1C5" stroke-width="2"/>
+<path d="M467 741L548 772" fill="none" stroke="#697FAF" stroke-width="2.7"/>
+<path d="M467 774L548 772" fill="none" stroke="#697FAF" stroke-width="2.7"/>
+<path d="M467 807L548 772" fill="none" stroke="#697FAF" stroke-width="2.7"/>
+<circle cx="382" cy="724" r="9" fill="#DCE5F5" stroke="#3F5889" stroke-width="2.4"/>
+<circle cx="382" cy="757" r="9" fill="#DCE5F5" stroke="#3F5889" stroke-width="2.4"/>
+<circle cx="382" cy="790" r="9" fill="#DCE5F5" stroke="#3F5889" stroke-width="2.4"/>
+<circle cx="382" cy="823" r="9" fill="#DCE5F5" stroke="#3F5889" stroke-width="2.4"/>
+<circle cx="467" cy="741" r="10" fill="#697FAF" stroke="#3F5889" stroke-width="2.4"/>
+<circle cx="467" cy="774" r="10" fill="#697FAF" stroke="#3F5889" stroke-width="2.4"/>
+<circle cx="467" cy="807" r="10" fill="#697FAF" stroke="#3F5889" stroke-width="2.4"/>
+<circle cx="548" cy="772" r="12" fill="#EEC85F" stroke="#926A04" stroke-width="3"/>
+<text x="478" y="868" font-size="25" fill="#14232D" text-anchor="middle">Arrival time forecast</text>
+<path d="M561 772H606V741M606 772V837" fill="none" stroke="#14232D" stroke-width="3"/>
+<circle cx="606" cy="772" r="4.6" fill="#14232D" stroke="none" stroke-width="0"/>
+<path d="M606 741 L632 741" fill="none" stroke="#14232D" stroke-width="2.8"/><path d="M643 741 L631 746.16 L631 735.84 Z" fill="#14232D" stroke="none" stroke-width="0"/>
+<path d="M606 837 L632 837" fill="none" stroke="#14232D" stroke-width="2.8"/><path d="M643 837 L631 842.16 L631 831.84 Z" fill="#14232D" stroke="none" stroke-width="0"/>
+<text x="768" y="690" font-size="26" fill="#14232D" text-anchor="middle" font-weight="700">Time → estimate</text>
+<text x="1040" y="690" font-size="28" fill="#14232D" text-anchor="middle" font-weight="700">Holding decision</text>
+<text x="750" y="751" font-size="27" fill="#3F5889" text-anchor="middle" font-weight="700">20 s → 55 s</text>
+<text x="750" y="847" font-size="27" fill="#926A04" text-anchor="middle" font-weight="700">30 s → 70 s</text>
+<path d="M852 741 L894 741" fill="none" stroke="#14232D" stroke-width="2.8"/><path d="M905 741 L893 746.16 L893 735.84 Z" fill="#14232D" stroke="none" stroke-width="0"/>
+<path d="M852 837 L894 837" fill="none" stroke="#14232D" stroke-width="2.8"/><path d="M905 837 L893 842.16 L893 831.84 Z" fill="#14232D" stroke="none" stroke-width="0"/>
+<g transform="translate(961 741) scale(0.83)">
+<circle cx="0" cy="0" r="36" fill="#FFFFFF" stroke="#3F5889" stroke-width="3.2"/>
+<path d="M0 -27L0 -31" fill="none" stroke="#3F5889" stroke-width="3"/>
+<path d="M13.499999999999998 -23.382685902179844L15.499999999999998 -26.8467875173176" fill="none" stroke="#3F5889" stroke-width="1.5"/>
+<path d="M23.38268590217984 -13.500000000000004L26.846787517317598 -15.500000000000004" fill="none" stroke="#3F5889" stroke-width="1.5"/>
+<path d="M27 -1.6532731788489269e-15L31 -1.8982025386783976e-15" fill="none" stroke="#3F5889" stroke-width="3"/>
+<path d="M23.382685902179844 13.499999999999995L26.8467875173176 15.499999999999993" fill="none" stroke="#3F5889" stroke-width="1.5"/>
+<path d="M13.499999999999998 23.382685902179844L15.499999999999998 26.8467875173176" fill="none" stroke="#3F5889" stroke-width="1.5"/>
+<path d="M3.3065463576978537e-15 27L3.796405077356795e-15 31" fill="none" stroke="#3F5889" stroke-width="3"/>
+<path d="M-13.499999999999993 23.382685902179848L-15.499999999999991 26.846787517317605" fill="none" stroke="#3F5889" stroke-width="1.5"/>
+<path d="M-23.382685902179837 13.500000000000012L-26.84678751731759 15.500000000000014" fill="none" stroke="#3F5889" stroke-width="1.5"/>
+<path d="M-27 4.95981953654678e-15L-31 5.694607616035192e-15" fill="none" stroke="#3F5889" stroke-width="3"/>
+<path d="M-23.38268590217984 -13.500000000000004L-26.846787517317598 -15.500000000000004" fill="none" stroke="#3F5889" stroke-width="1.5"/>
+<path d="M-13.500000000000012 -23.382685902179837L-15.500000000000014 -26.84678751731759" fill="none" stroke="#3F5889" stroke-width="1.5"/>
+<path d="M0 0L0 -16" fill="none" stroke="#14232D" stroke-width="3.5"/>
+<path d="M0 0L18.186533479473212 -10.500000000000002" fill="none" stroke="#3F5889" stroke-width="3.8"/>
+<circle cx="0" cy="0" r="3.6" fill="#3F5889" stroke="none" stroke-width="0"/>
+</g>
+<text x="1019" y="742" font-size="27" fill="#3F5889" text-anchor="start" font-weight="700">Wait 10 s</text>
+<text x="1019" y="773" font-size="24" fill="#14232D" text-anchor="start">Return to (a)</text>
+<path d="M650 792L1188 792" fill="none" stroke="#A3B1C5" stroke-width="1.5"/>
+<g transform="translate(961 841) scale(0.52)">
+<g transform="translate(0 0) scale(1)">
+<rect x="-48" y="-40" width="62" height="9" rx="3" fill="#FFFFFF" stroke="#3F5889" stroke-width="2.7"/>
+<path d="M-68 17V-21 Q-68 -32 -57 -32H47 Q56 -32 60 -22 L70 0 V19 Q70 26 63 26 H-61 Q-68 26 -68 17Z" fill="#DCE5F5" stroke="#3F5889" stroke-width="3"/>
+<path d="M-60 -23 H50 L59 -3 H-60 Z" fill="#FFFFFF" stroke="#3F5889" stroke-width="2.4"/>
+<path d="M-38 -23V-3M-16 -23V-3M6 -23V-3M41 -23V-3" fill="none" stroke="#3F5889" stroke-width="2.2"/>
+<path d="M-66 8H68" fill="none" stroke="#697FAF" stroke-width="5"/>
+<rect x="17" y="-23" width="20" height="48" rx="1" fill="#FFFFFF" stroke="#3F5889" stroke-width="2.5"/>
+<path d="M27 -23L27 25" fill="none" stroke="#3F5889" stroke-width="1.7"/>
+<rect x="60" y="13" width="9" height="6" rx="2" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<circle cx="-43" cy="26" r="10.5" fill="#FFFFFF" stroke="#14232D" stroke-width="3.5"/><circle cx="-43" cy="26" r="4" fill="#3F5889" stroke="none" stroke-width="0"/>
+<circle cx="48" cy="26" r="10.5" fill="#FFFFFF" stroke="#14232D" stroke-width="3.5"/><circle cx="48" cy="26" r="4" fill="#3F5889" stroke="none" stroke-width="0"/>
+</g>
+<path d="M-106 -12H-82M-96 0H-77M-110 12H-81" fill="none" stroke="#697FAF" stroke-width="4"/>
+</g>
+<text x="1019" y="831" font-size="27" fill="#926A04" text-anchor="start" font-weight="700">Depart</text>
+<text x="1019" y="862" font-size="23" fill="#14232D" text-anchor="start">Forecast over 60 s</text>
+<path d="M1216 659L1216 878" fill="none" stroke="#A3B1C5" stroke-width="2" stroke-dasharray="8 7"/>
+<text x="1443" y="690" font-size="28" fill="#526478" text-anchor="middle" font-weight="700">Training only</text>
+<text x="1332" y="746" font-size="25" fill="#926A04" text-anchor="middle" font-weight="700">Prediction</text>
+<text x="1552" y="746" font-size="25" fill="#3F5889" text-anchor="middle" font-weight="700">Actual arrival</text>
+<path d="M1332 762 L1332 794 L1401 794" fill="none" stroke="#526478" stroke-width="2.6" stroke-dasharray="6 5"/><path d="M1411 794 L1400 798.73 L1400 789.27 Z" fill="#526478" stroke="none" stroke-width="0"/>
+<path d="M1552 762 L1552 794 L1485 794" fill="none" stroke="#526478" stroke-width="2.6" stroke-dasharray="6 5"/><path d="M1475 794 L1486 789.27 L1486 798.73 Z" fill="#526478" stroke="none" stroke-width="0"/>
+<circle cx="1443" cy="794" r="27" fill="#EEF2F7" stroke="#526478" stroke-width="2"/>
+<text x="1443" y="802" font-size="26" fill="#14232D" text-anchor="middle" font-weight="700">|Δ|</text>
+<text x="1444" y="858" font-size="26" fill="#14232D" text-anchor="middle" font-weight="700">Absolute error</text>
+</g>
+</svg>

@@ -1,7 +1,7 @@
 ---
 name: mobility-manuscripts
 description: >-
-  Plan, critique, or revise engineering research papers, especially on intelligent vehicles, transportation systems, and wireless communications. Connect the research question to the findings and their implications. Use for section logic, contributions, literature synthesis, Methods outlines from technical notes, architecture diagrams and their relation to the text, equations, results prose, captions, terminology, scoped LaTeX revisions, and oral explanations. 支持用中文讨论英文论文，如梳理论证、搭建方法章、规划框架图与局部图、核对图文、解释公式、统一术语、润色结果、标注修改和准备汇报。 Work from supplied material. Exclude running experiments, processing datasets, and auditing research records.
+  Plan, critique, or revise engineering papers, especially on intelligent vehicles, transportation systems, and wireless communications. Connect the research question to the evidence. Use for section logic, literature synthesis, Methods outlines, equations, results, terminology, scoped LaTeX revisions and oral explanations. Plan, draw or review research frameworks, model diagrams, quantitative plots and case comparisons from supplied material. 支持中英文论文写作、搭建方法章、技术路线图、模型架构图、数据分析图、连续案例对比、图文核对、标注修改和汇报。 Exclude running experiments, processing datasets, and auditing research records.
 license: MIT
 ---
 
@@ -38,6 +38,7 @@ For a whole-paper review, read the question and the main finding together. If th
 |---|---|
 | Explain, evaluate, or plan, including “先梳理逻辑” | Give the argument, the specific difficulty, and a proposed repair. Leave files untouched. |
 | Plan Methods from notes, a diagram, or an existing draft | Give a proposed order, the question and output of each part, and where figures or equations clarify the method. Call out missing decisions before drafting around them. |
+| Plan, draw or review a figure | Separate a proposed design from a request for artwork. Use the supplied evidence and reference style. Only insert the figure into a manuscript when asked. |
 | Show current wording, including “发我原文” | Reproduce the passage faithfully, with requested equations and rendered reference numbers. Separate any commentary. |
 | Give alternatives or show a draft first | Provide the requested text in chat. Make alternatives differ in emphasis or logic. Wait before applying them. |
 | Edit a named passage | Edit that span only. A terminology pass preserves paragraph roles and order. A structural rewrite may move ideas within the authorized scope. |
@@ -54,10 +55,11 @@ Read only the guide needed for the current task. Combine guides for requests tha
 | Polish sentences, unify phrases, choose voice, remove defensive prose | [Language and terminology](references/language.md) |
 | Establish motivation, a gap, a research question, challenges, and contributions | [Introduction](references/introduction.md) |
 | Synthesize prior work and place citations | [Related work and citations](references/related-work.md) |
-| Structure Methods, explain a mechanism, plan a framework diagram, or edit equations | [Methods: structure, figures and equations](references/methods.md) |
+| Structure Methods, explain a mechanism or edit equations | [Methods: structure and equations](references/methods.md) |
 | Describe experimental setup, metrics, findings, ablations, and implications | [Experiments and discussion](references/results.md) |
 | Align the title, abstract, and conclusion | [Title, abstract, and conclusion](references/framing.md) |
-| Edit figure references, captions, tables, and layout | [Figures and tables](references/figures-tables.md) |
+| Plan or draw a research framework, model diagram, quantitative plot or case comparison | [Designing a research figure](references/figure.md) |
+| Edit cross-references, captions, tables or placement on the page | [Captions, tables and layout](references/figures-tables.md) |
 | Work with a source file, revision colors, versions, or PDF output | [Revision workflow](references/revision.md) |
 | Explain a module or prepare a spoken account of the paper | [Technical explanations](references/explanations.md) |
 

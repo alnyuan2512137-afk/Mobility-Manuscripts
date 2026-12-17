@@ -21,7 +21,7 @@
 
 The examples draw on transportation, vehicles, and communications. Discuss the paper in Chinese or English. The skill keeps the manuscript in its original language unless you request a change.
 
-[Try a worked example](#walkthrough) · [See an evidence check](#evidence) · [Choose an editing task](#tasks) · [Install](#install)
+[Try a worked example](#walkthrough) · [Figure gallery](#gallery) · [Check a claim](#evidence) · [Choose an editing task](#tasks) · [Install](#install)
 
 ## 🧭 How the research question shapes the paper
 
@@ -76,6 +76,49 @@ The arrow returns to **waiting**, not **selection**. A return to selection would
 <summary><strong>Check your draft: 40 s have passed. The selected bus is now 25 s away. What happens?</strong></summary>
 
 The controller ends the wait. Only 20 s remain. If the draft allows another 60 s, it has silently reset the deadline. If the diagram sends the controller back to the list of buses, it has changed the selection rule.
+
+</details>
+
+<a name="gallery"></a>
+
+## 🎨 One question, three research figures
+
+**Can a bus leave earlier without losing a transfer?** These editable examples extend the fictional notes above. For this gallery only, assume passengers can board as soon as the connecting bus arrives. The forecasts are illustrative, not outputs from a trained model. All times are measured from scheduled departure.
+
+### 1. Research framework · What should the test compare?
+
+Replay the same trip twice. Both rules end the wait at boarding or after 60 seconds, whichever comes first. Only the updated rule can also release the bus early when the predicted arrival passes the deadline.
+
+![A transfer map, two possible arrivals and separate tests of the two holding rules. Both tests record waiting time and transfer success.](examples/figures/01-research-framework.svg)
+
+[Editable SVG](examples/figures/01-research-framework.svg) · [Design a research framework](skills/mobility-manuscripts/references/figure.md#research-framework)
+
+### 2. Model architecture · Where does the forecast come from?
+
+This optional model illustrates one way to produce a forecast. Recent motion determines how much each remaining route segment contributes. The controller receives the prediction. The actual arrival is available only for training and evaluation.
+
+![A motion encoder and a route encoder feed an attention operation. Their features predict arrival time, with a separate training path.](examples/figures/02-model-architecture.svg)
+
+[Editable SVG](examples/figures/02-model-architecture.svg) · [Trace a model's information flow](skills/mobility-manuscripts/references/figure.md#model-architecture)
+
+### 3. Case comparison · What did leaving early change?
+
+Both forecasts put arrival at 70 seconds, so the updated rule releases the bus at 30 seconds. In A, the passengers arrive at 50 seconds and could have boarded under the fixed rule. In B, they arrive at 80 seconds and would miss either bus. **The same early departure costs a transfer in only one case.**
+
+![Event-aligned scenes compare the two rules at the decision and at passenger arrival. Motion lines indicate departure and an empty stop means the bus has left.](examples/figures/03-case-comparison.svg)
+
+[Editable SVG](examples/figures/03-case-comparison.svg) · [Choose a case and align the frames](skills/mobility-manuscripts/references/figure.md#qualitative-analysis)
+
+<details>
+<summary><strong>Try this on your own figure</strong></summary>
+
+```text
+$mobility-manuscripts
+Read the research question and the passage that cites this figure.
+What should a reader be able to see that the paragraph alone cannot show?
+Propose a panel order, identify the essential arrows or comparisons,
+and tell me what to remove. Give me a plan before drawing.
+```
 
 </details>
 
@@ -190,8 +233,9 @@ The [entry point](skills/mobility-manuscripts/SKILL.md) distinguishes discussion
 | Writing task | Guides |
 |---|---|
 | 🧭 Frame a question and answer it consistently | [Introduction](skills/mobility-manuscripts/references/introduction.md) · [Title, abstract, conclusion](skills/mobility-manuscripts/references/framing.md) |
-| 🔎 Synthesize prior work and explain the method | [Related work](skills/mobility-manuscripts/references/related-work.md) · [Methods, diagrams and equations](skills/mobility-manuscripts/references/methods.md) |
-| 📊 Present findings and their implications | [Results and discussion](skills/mobility-manuscripts/references/results.md) · [Figures and tables](skills/mobility-manuscripts/references/figures-tables.md) |
+| 🔎 Synthesize prior work and explain the method | [Related work](skills/mobility-manuscripts/references/related-work.md) · [Methods and equations](skills/mobility-manuscripts/references/methods.md) |
+| 🎨 Plan, draw or review a research figure | [Figure design](skills/mobility-manuscripts/references/figure.md) · [Editable examples](#gallery) |
+| 📊 Present findings and place the evidence | [Results and discussion](skills/mobility-manuscripts/references/results.md) · [Captions, tables and layout](skills/mobility-manuscripts/references/figures-tables.md) |
 | 🖋️ Preserve terminology and accepted revisions | [Language](skills/mobility-manuscripts/references/language.md) · [Revision workflow](skills/mobility-manuscripts/references/revision.md) |
 | 🎙️ Explain a paper to a listener | [Technical explanations](skills/mobility-manuscripts/references/explanations.md) |
 

@@ -21,7 +21,7 @@
 
 示例来自交通、车辆和通信领域。可以用中文讨论英文稿件。每篇新稿都从当前材料中确定术语，默认保留原稿语言。
 
-[直接试一个完整案例](#walkthrough) · [看数据能支持什么结论](#evidence) · [按任务选用法](#tasks) · [安装](#install)
+[直接试一个完整案例](#walkthrough) · [论文配图示例](#gallery) · [看数据能支持什么结论](#evidence) · [按任务选用法](#tasks) · [安装](#install)
 
 ## 🧭 围绕研究问题形成论证闭环
 
@@ -76,6 +76,48 @@ $mobility-manuscripts
 <summary><strong>用一个具体时刻检查：已经等了 40 秒，接驳车还要 25 秒才到，这时怎么办？</strong></summary>
 
 应该发车。原定等待时间只剩 20 秒。如果读完正文还能再等 60 秒，说明截止时刻被悄悄重置了。如果沿着图中的箭头又要重新选车，说明图改变了选择规则。
+
+</details>
+
+<a name="gallery"></a>
+
+## 🎨 同一个研究问题，三张图分别讲什么？
+
+**能否让公交车早点发车，又不让乘客错过换乘？** 以下三张可编辑的示例图延续上面的虚构案例，假设接驳车到站后乘客即可换乘。图中时刻均从计划发车时刻算起，预测值仅用于演示，并非实际训练结果。
+
+### 1. 研究框架图｜怎样设计对照，才能回答研究问题？
+
+同一趟行程分别按两种规则回放。两种规则都在换乘完成或等待满 60 秒时发车。区别在于，采用更新规则时，如果预计到站时刻超过截止时刻，公交车还可以提前发车。
+
+![从换乘线路、两种实际到站情况，到两条独立的测试路径。两种规则都记录等待时长和换乘结果。](examples/figures/01-research-framework.svg)
+
+[可编辑 SVG](examples/figures/01-research-framework.svg) · [研究框架图的组织方式](skills/mobility-manuscripts/references/figure.md#research-framework)
+
+### 2. 模型架构图｜预计到站时刻是怎么得到的？
+
+这里另设一个示例模型，展示一种可能的预测方式。车辆近期的运动状态决定了剩余各路段在预测中的权重。控制器接收的是预测值，实际到站时刻只用于训练和评估。
+
+![车辆运动和剩余路线分别编码，通过注意力加权得到路线特征。图中分开标出到站时刻预测、发车决策和训练路径。](examples/figures/02-model-architecture.svg)
+
+[可编辑 SVG](examples/figures/02-model-architecture.svg) · [如何画清模型的信息流](skills/mobility-manuscripts/references/figure.md#model-architecture)
+
+### 3. 案例对比图｜同样提前发车，乘客都会错过换乘吗？
+
+第 30 秒，两趟接驳车都预计在第 70 秒到站，采用更新规则的公交车因此提前发车。A 中乘客实际在第 50 秒到站，按原规则还能赶上。B 中乘客直到第 80 秒才到，两种规则下都赶不上。**同一个发车决定，只在 A 中改变了换乘结果。**
+
+![按发车决策和乘客到站两个事件对齐画面。车后的运动线表示正在发车，空站台表示车辆已经离开。](examples/figures/03-case-comparison.svg)
+
+[可编辑 SVG](examples/figures/03-case-comparison.svg) · [如何选择案例、对齐关键帧](skills/mobility-manuscripts/references/figure.md#qualitative-analysis)
+
+<details>
+<summary><strong>用自己的论文试一次</strong></summary>
+
+```text
+$mobility-manuscripts
+阅读研究问题和引用这张图的正文。有哪些信息只看正文很难理解，需要图来展示？
+请给出分区和阅读顺序，指出必须保留的箭头或对照关系，以及可以删掉的内容。
+先讲方案，暂时不绘图。
+```
 
 </details>
 
@@ -189,8 +231,9 @@ $mobility-manuscripts
 | 想解决的问题 | 具体指南 |
 |---|---|
 | 🧭 如何从实际需求引出研究问题，让结论回应问题 | [引言](skills/mobility-manuscripts/references/introduction.md) · [题目、摘要与结论](skills/mobility-manuscripts/references/framing.md) |
-| 🔎 如何从已有工作讲到方法选择，再讲清原理 | [相关工作与引用](skills/mobility-manuscripts/references/related-work.md) · [方法章结构、配图与公式](skills/mobility-manuscripts/references/methods.md) |
-| 📊 如何组织主要发现，分配正文、图和表的作用 | [实验结果与讨论](skills/mobility-manuscripts/references/results.md) · [图表与排版](skills/mobility-manuscripts/references/figures-tables.md) |
+| 🔎 如何从已有工作讲到方法选择，再讲清原理 | [相关工作与引用](skills/mobility-manuscripts/references/related-work.md) · [方法章结构与公式](skills/mobility-manuscripts/references/methods.md) |
+| 🎨 如何选图、绘制框架与模型、组织案例对比 | [论文配图指南](skills/mobility-manuscripts/references/figure.md) · [可编辑示例](#gallery) |
+| 📊 如何组织主要发现，安排图注和表格 | [实验结果与讨论](skills/mobility-manuscripts/references/results.md) · [图注、表格与排版](skills/mobility-manuscripts/references/figures-tables.md) |
 | 🖋️ 如何保持前后表达一致，按指定版本标注或恢复 | [语言与术语](skills/mobility-manuscripts/references/language.md) · [修改与审阅](skills/mobility-manuscripts/references/revision.md) |
 | 🎙️ 如何解释一个公式、模块或整篇研究 | [技术解释与口头汇报](skills/mobility-manuscripts/references/explanations.md) |
 

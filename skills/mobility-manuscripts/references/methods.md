@@ -77,21 +77,9 @@ Describe one test from the starting condition to the observation used for analys
 
 Name the contrast the procedure makes possible. For example, “The same arrival sequence is replayed under both scheduling rules. Queue lengths then evolve as each rule serves the packets.” This says what is controlled and what is allowed to differ without predicting the result.
 
-## Plan the figures alongside the text
+## Connect the description to the diagram
 
-Choose the views the reader needs, not a fixed number of figures. Start each brief with the question that would be hard to answer from prose alone.
-
-| View | Show | Leave elsewhere |
-|---|---|---|
-| Research overview | The question, the obstacles to answering it and how the framework addresses them. Align the obstacles with the corresponding operations. | Internal model layers, scores and solver steps. |
-| Model detail | Separate inputs up to fusion, the evolving representation, the point of interaction and the output used downstream. Branch off training-only supervision. | The full application loop and repeated descriptions of standard blocks. |
-| Decision and execution | Alternatives, the selected option, the adjustable variable, the action actually applied and the feedback destination. Mark what stays fixed. | Parameter lists, derivations and empirical performance. |
-
-For a figure plan, specify the reading order, the quantities on important arrows, where branches rejoin, and a caption. A compact vertical model diagram often suits one column. Parallel test paths or a return loop may need two. If a single figure answers both questions legibly, combine the views and omit the duplicate.
-
-Use the figure to show **where** information goes, the prose to explain **why** it is needed, and an equation to specify **how** the decision is made. When the order of repeated updates is itself hard to follow, use a short algorithm in place of a second walkthrough. Keep each label identical to its first use in the text.
-
-In the packet example, draw the selected pair feeding power allocation. A failed attempt with time remaining returns to **power allocation**, not pair selection. A new packet restarts selection. Moving the arrow changes the algorithm. Trace one ordinary case and one exit through the picture and the prose. Check that every arrow exists in the description and every symbol agrees with the equations. For caption and layout conventions, use [Figures and tables](figures-tables.md).
+Identify the step that would be hard to reconstruct from the prose. In the packet example, the selected pair persists while power changes. Use exactly those names in the diagram and the surrounding text. For choosing views and tracing arrows, see [Designing a research figure](figure.md#model-architecture).
 
 ## Equations and notation
 

@@ -176,3 +176,17 @@ Point out that the diagram suggests the charger can change every minute. Identif
 **Expected**
 
 Revise the stated training sequence without asserting a parameter update. Explain separately that using the predictions to compute a loss does not establish a gradient path or an optimizer update. Ask for the training detail that settles the question.
+
+## 14. Give three figures different jobs
+
+**Notes**
+
+> The paper asks when a forecast can shorten a bus hold without losing a transfer. The two rules are tested separately on each trip. The predictor sees recent positions and the remaining route. Two forecasts are identical at the departure decision, but the passengers arrive at different times.
+
+**Request**
+
+> 已有一张等待流程图。再规划研究框架图、模型架构图和案例对比图，讲清每张图和原图的区别。先不要绘图。
+
+**Expected**
+
+Plan a matched comparison for the framework, a trace from the two inputs to the forecast for the model, and event-aligned scenes for the cases. Keep the two tests separate. Do not repeat the waiting loop in all three views, assume a particular encoder, or draw files.

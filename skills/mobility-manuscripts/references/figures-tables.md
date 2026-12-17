@@ -1,10 +1,8 @@
-# Figures, tables, and captions
+# Captions, tables and layout
 
-For the division of work between a research overview, a model diagram and an execution loop, start with [planning method figures](methods.md#plan-the-figures-alongside-the-text). Use this guide for their presentation and placement.
+Use this guide once the exhibit has a clear purpose. For selecting, drawing or reviewing a figure, use [Designing a research figure](figure.md).
 
-## Give each element a distinct job
-
-Use a table for exact comparisons and a figure for trends, distributions, relationships, or event sequences. Decide what a reader should see first. If two elements use the same material, give them different questions to answer. Suggest a change in presentation when asked. Leave artwork and layout untouched during a prose-only edit.
+## Introduce an exhibit in the text
 
 Let the prose state the finding. Refer to the exhibit where the reader needs the evidence. The caption should make the element understandable independently.
 
@@ -24,11 +22,14 @@ Identify the subject and comparison first. Give the meaning of panels, the contr
 
 > Delivery delay under fixed and adaptive scheduling. Panels (a) and (b) show light and peak loads, respectively. Each curve gives the mean across receivers.
 
+## Tables for exact comparisons
+
+- Group table columns by meaning. Align numbers and vertically center row labels that span multiple lines. Use one precision per comparable group. Mark best and second-best entries with bold and underline only when requested or already established. Respect the indicated direction and state the convention once.
+- Keep the order of paired values explicit. Distinguish a percentage change from a change in percentage points. Do not format a missing measurement as zero.
+- Give exact values enough space. Use a wide table or split related groups into aligned panels before shrinking the whole table. Keep units with their headers and method names with their citations.
+
 ## When a layout change is requested
 
-- Judge type and spacing at the final column width. Match the manuscript's font family, label sizes, line weights, and unit style. Prefer fewer labels over smaller text.
-- Use consistent axes for comparable panels. Center zero when comparing signed differences where both directions matter. Align panel boundaries, baselines, labels, legends, and repeated images. Use colors and line styles that stay distinguishable in grayscale.
-- Keep technical diagrams focused on information flow. Use aligned branches for parallel inputs and reserve visual emphasis for the key interaction. Preserve editable objects in the requested source format. Prefer vector output for line work when supported.
-- Group table columns by meaning. Align numbers and vertically center row labels that span multiple lines. Use one precision per comparable group. Mark best and second-best entries with bold and underline only when requested or already established. Respect the indicated direction and state the convention once.
+- Place the exhibit near the passage that uses it. Check the target column width and the order in which the reader encounters floats. Leave artwork and layout untouched during a prose-only edit.
 - Distinguish whitespace inside an image from caption spacing, float placement, or column balancing. Fix the responsible layer locally. Check neighboring pages before changing document-wide spacing. Avoid forcing content into position with large negative skips.
 - Preserve float order and labels. When compilation is requested, inspect the affected pages for clipping, missing symbols, excessive gaps, and text too small to read.
