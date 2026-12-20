@@ -234,8 +234,8 @@ The [entry point](skills/mobility-manuscripts/SKILL.md) distinguishes discussion
 |---|---|
 | 🧭 Frame a question and answer it consistently | [Introduction](skills/mobility-manuscripts/references/introduction.md) · [Title, abstract, conclusion](skills/mobility-manuscripts/references/framing.md) |
 | 🔎 Synthesize prior work and explain the method | [Related work](skills/mobility-manuscripts/references/related-work.md) · [Methods and equations](skills/mobility-manuscripts/references/methods.md) |
-| 🎨 Plan, draw or review a research figure | [Figure design](skills/mobility-manuscripts/references/figure.md) · [Editable examples](#gallery) |
-| 📊 Present findings and place the evidence | [Results and discussion](skills/mobility-manuscripts/references/results.md) · [Captions, tables and layout](skills/mobility-manuscripts/references/figures-tables.md) |
+| 🎨 Plan, draw or review a research figure | [Figure design](skills/mobility-manuscripts/references/figure.md) · [Method workflows](skills/mobility-manuscripts/references/figure.md#method-workflow) · [Editable examples](#gallery) |
+| 📊 Present findings and place the evidence | [Results and discussion](skills/mobility-manuscripts/references/results.md) · [Figure captions](skills/mobility-manuscripts/references/figures-tables.md#figure-captions) · [Table titles, notes and layout](skills/mobility-manuscripts/references/figures-tables.md#table-captions-and-notes) |
 | 🖋️ Preserve terminology and accepted revisions | [Language](skills/mobility-manuscripts/references/language.md) · [Revision workflow](skills/mobility-manuscripts/references/revision.md) |
 | 🎙️ Explain a paper to a listener | [Technical explanations](skills/mobility-manuscripts/references/explanations.md) |
 

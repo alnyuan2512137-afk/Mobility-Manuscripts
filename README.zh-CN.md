@@ -232,8 +232,8 @@ $mobility-manuscripts
 |---|---|
 | 🧭 如何从实际需求引出研究问题，让结论回应问题 | [引言](skills/mobility-manuscripts/references/introduction.md) · [题目、摘要与结论](skills/mobility-manuscripts/references/framing.md) |
 | 🔎 如何从已有工作讲到方法选择，再讲清原理 | [相关工作与引用](skills/mobility-manuscripts/references/related-work.md) · [方法章结构与公式](skills/mobility-manuscripts/references/methods.md) |
-| 🎨 如何选图、绘制框架与模型、组织案例对比 | [论文配图指南](skills/mobility-manuscripts/references/figure.md) · [可编辑示例](#gallery) |
-| 📊 如何组织主要发现，安排图注和表格 | [实验结果与讨论](skills/mobility-manuscripts/references/results.md) · [图注、表格与排版](skills/mobility-manuscripts/references/figures-tables.md) |
+| 🎨 如何选图、绘制框架与模型、组织案例对比 | [论文配图指南](skills/mobility-manuscripts/references/figure.md) · [方法流程图](skills/mobility-manuscripts/references/figure.md#method-workflow) · [可编辑示例](#gallery) |
+| 📊 如何组织主要发现，安排图注和表格 | [实验结果与讨论](skills/mobility-manuscripts/references/results.md) · [图注写法](skills/mobility-manuscripts/references/figures-tables.md#figure-captions) · [表题、表注与排版](skills/mobility-manuscripts/references/figures-tables.md#table-captions-and-notes) |
 | 🖋️ 如何保持前后表达一致，按指定版本标注或恢复 | [语言与术语](skills/mobility-manuscripts/references/language.md) · [修改与审阅](skills/mobility-manuscripts/references/revision.md) |
 | 🎙️ 如何解释一个公式、模块或整篇研究 | [技术解释与口头汇报](skills/mobility-manuscripts/references/explanations.md) |
 

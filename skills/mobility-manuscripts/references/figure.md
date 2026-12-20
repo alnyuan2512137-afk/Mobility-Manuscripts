@@ -11,7 +11,8 @@ Complete one sentence before choosing a layout: *The reader needs to see ___ to 
 | Reader's question | Start here | What the figure must make visible |
 |---|---|---|
 | Why was the study designed this way? | [Research framework](#research-framework) | The unresolved question and the comparison that can answer it. |
-| How is an output produced? | [Model architecture](#model-architecture) | Where the information changes and which operation consumes it. |
+| How does the model transform its inputs? | [Model architecture](#model-architecture) | Where information changes and which operation uses it. |
+| How does the method proceed? | [Method workflow](#method-workflow) | What passes between steps, what determines a branch and where an update takes effect. |
 | Under what conditions does a result change? | [Quantitative results](#quantitative-results) | The contrast, its baseline and the variation hidden by an average. |
 | How did a particular outcome arise? | [Qualitative analysis](#qualitative-analysis) | An event, a response and a consequence on the same timeline. |
 
@@ -19,15 +20,13 @@ These are alternatives, not a required set. If a table already gives the exact v
 
 ## Research framework
 
-A research overview starts with a question. A method overview starts with an input. Decide which one the manuscript is missing before drawing another pipeline.
+Start with the unresolved question. Keep its scope intact. A few examples can illustrate a choice without implying that they exhaust the possibilities. Check whether the reader can see why the comparison matters before learning its outcome.
 
 - **Research question.** Put the decision or contrast in view. Show the same situation under two alternatives, the information available to each system, or the competing consequences of a choice. A question alone rarely needs a full panel. Leave the winner open.
 - **Challenges.** Depict what makes the decision difficult. A changing forecast, for example, can be shown against a deadline that stays fixed. Match each difficulty to the part of the study that addresses it. Do not introduce module names in place of problems.
 - **Proposed framework.** Follow the material from the starting conditions through the proposed operations to the observation used for evaluation. If two systems run separately, split the paths and bring them together at comparison, not at a shared action. Let a baseline bypass a module it does not use.
 
 For a wide figure, try two upper panels for the decision and the obstacle, then one lower band for the comparison. Reuse an object across panels when its role persists. Use a real example, a schematic and a process view for different jobs instead of drawing the same flow three times.
-
-A **method overview** can instead show how a candidate becomes a decision and then an executed action. Show the baseline, optional paths and feedback destinations. Leave internal representations for the local model diagram. If the same graphic already explains both research design and execution, omit the duplicate.
 
 ## Model architecture
 
@@ -43,7 +42,11 @@ Trace one input all the way to the quantity used downstream. Put the most conseq
 
 For a narrow column, keep a vertical path with a small inset beside the key operation. For a wide model diagram, order the main stages left to right and place supervision off that path. Use a small number of named boxes for operations that have no clearer visual representation.
 
-**Check every return arrow.** What was executed? What changed? What stays fixed? Which operation runs next? Trace one ordinary update and one stopping condition. In a bus transfer example, a new arrival estimate can trigger another wait for the *same* bus. Returning the arrow to bus selection would describe a different controller. Keep repeated sampling, training feedback and real execution distinct.
+## Method workflow
+
+Follow one input through the operations to the resulting decision or action. Label each step with what it does. Where the next step would be ambiguous, name the quantity passed along the arrow or the condition that selects the branch. Show a shared step once and separate paths only where their operations differ. Leave internal model representations to the architecture diagram.
+
+For a loop, trace one update and one stopping condition. Identify what changes, what stays fixed and which step runs next. For example, a new arrival estimate can trigger another wait for the *same* bus. Returning the arrow to bus selection would describe a different controller. Keep repeated sampling, training feedback and real execution distinct.
 
 ## Quantitative results
 
@@ -80,12 +83,13 @@ Inspect a figure the author has approved. Carry over the project's typography, l
 
 - Sketch at the final width. Use a single column for one path or local detail and two columns when aligned comparisons need the space. Shorten labels or split the view before reducing type.
 - Keep the reading direction consistent. Reserve a margin for return paths. Distinguish data flow from supervision or alternatives with line styles, labels or symbols. Avoid arrow crossings and ambiguous endpoints.
+- Use a frame to group related operations when the boundary helps the reader follow the method. Remove redundant frames and arrows, then trace the main path again to check that every dependency is still clear.
 - Reuse colors for the same entities. Pair them with shapes or line styles so the comparison survives grayscale. Use whitespace, alignment and light separators before adding another frame. Reserve the strongest contrast for the decision or evidence that matters.
 - Use the paper's terms, symbols, capitalization and units. Keep panel letters in reading order, give repeated axes or legends a shared home, and remove titles that repeat the caption.
 
 ## Figure, text and delivery
 
-The prose states why the reader needs the figure. The figure shows the relationship. The caption identifies how to read it. An equation specifies the exact operation where needed. Check them by following one object or observation across all four. If a diagram and the supplied description disagree, identify the conflicting arrow or label rather than silently choosing a mechanism.
+Follow one object or observation through the figure, [caption](figures-tables.md#figure-captions), prose and any corresponding equation. Check the names, symbols and direction of each operation. If the diagram and description disagree, identify the conflicting arrow or label and flag the discrepancy before attributing a mechanism to the method.
 
 For artwork requests, preserve editable text, paths and arrows in the requested format. Prefer SVG for line work, native objects for an editable presentation, and a vector PDF for a paper when supported. A flattened image on a slide is not an editable diagram. For plots, retain the supplied values and the plotting source. Label fictional examples and keep them separate from research evidence.
 

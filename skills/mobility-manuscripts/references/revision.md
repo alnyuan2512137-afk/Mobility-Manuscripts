@@ -32,6 +32,10 @@ For a review pass, keep the designated comparison text available independently o
 
 ## Build when requested
 
-Honor the specified order if the user wants to inspect wording before any build. Use the existing project command, engine, and bibliography workflow when available. Check the build log for new errors, unresolved citations, undefined references, and layout warnings affecting the edited area. Inspect the changed pages and any explicit page, figure, or column targets if a renderer is available. Keep layout repairs within scope.
+Honor the specified order if the user wants to inspect wording before any build. Use the existing project command, engine, and bibliography workflow when available. Follow the target venue's template for layout and references.
+
+- Check the log for new errors, unresolved citations, undefined references and layout warnings affecting the edited area.
+- Inspect the rendered PDF at its intended reading size when a renderer is available. Check changed pages and any requested page, figure or column targets. Look for clipped labels, missing symbols, crowded headings, misaligned columns and excessive gaps around equations, figures, tables and captions.
+- If content moved, check adjacent pages and the order of figures and tables. Verify that affected references use the manuscript's style and resolve to the intended items. Keep repairs within the requested scope.
 
 Return the current output file and the requested text or summary. Distinguish a successful build from visual inspection. If a build is blocked, report what was edited and the concrete blocker. Do not offer an older PDF as the updated output.

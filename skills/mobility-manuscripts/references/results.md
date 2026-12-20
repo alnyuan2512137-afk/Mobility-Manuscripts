@@ -14,6 +14,8 @@ A short opening can tell the reader what is evaluated and in what order. For eac
 
 Write the answer to a local question first. Choose one or two contrasts that make the answer visible, then explain what the contrast suggests. A paragraph supporting a later argument can stop there. Reserve the broader implication for the passage that actually supports it.
 
+When a figure and table support the same finding, use the figure to locate the pattern and the table to quantify it. Connect them in one argument and leave instructions for reading the display in the [caption or table note](figures-tables.md).
+
 **Illustrative source facts**  
 For a fictional scheduling example, average delay was 24 ms under fixed scheduling and 16 ms under adaptive scheduling during peak load. At light load, both averaged 7 ms.
 

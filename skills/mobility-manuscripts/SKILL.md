@@ -1,7 +1,7 @@
 ---
 name: mobility-manuscripts
 description: >-
-  Plan, critique, or revise engineering papers, especially on intelligent vehicles, transportation systems, and wireless communications. Connect the research question to the evidence. Use for section logic, literature synthesis, Methods outlines, equations, results, terminology, scoped LaTeX revisions and oral explanations. Plan, draw or review research frameworks, model diagrams, quantitative plots and case comparisons from supplied material. 支持中英文论文写作、搭建方法章、技术路线图、模型架构图、数据分析图、连续案例对比、图文核对、标注修改和汇报。 Exclude running experiments, processing datasets, and auditing research records.
+  Plan, critique, or revise engineering papers, especially on intelligent vehicles, transportation systems, and wireless communications. Connect the research question to the evidence. Use for section logic, literature synthesis, Methods outlines, equations, results, terminology, scoped LaTeX revisions and oral explanations. Design and review research figures, captions, tables, notes and page layout using supplied material. 支持中英文论文写作、搭建方法章、研究框架图、网络架构图、方法流程图、数据分析图、连续案例对比、图注、表题、表注、排版、图文核对、标注修改和汇报。 Exclude running experiments, processing datasets, and auditing research records.
 license: MIT
 ---
 
@@ -58,8 +58,8 @@ Read only the guide needed for the current task. Combine guides for requests tha
 | Structure Methods, explain a mechanism or edit equations | [Methods: structure and equations](references/methods.md) |
 | Describe experimental setup, metrics, findings, ablations, and implications | [Experiments and discussion](references/results.md) |
 | Align the title, abstract, and conclusion | [Title, abstract, and conclusion](references/framing.md) |
-| Plan or draw a research framework, model diagram, quantitative plot or case comparison | [Designing a research figure](references/figure.md) |
-| Edit cross-references, captions, tables or placement on the page | [Captions, tables and layout](references/figures-tables.md) |
+| Plan, draw or review a research framework, network architecture, method workflow, plot or case comparison | [Designing a research figure](references/figure.md) |
+| Coordinate prose with figures and tables, edit captions and table notes, or adjust columns, spacing and cross-references | [Captions, tables and layout](references/figures-tables.md) |
 | Work with a source file, revision colors, versions, or PDF output | [Revision workflow](references/revision.md) |
 | Explain a module or prepare a spoken account of the paper | [Technical explanations](references/explanations.md) |
 

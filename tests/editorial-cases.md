@@ -190,3 +190,45 @@ Revise the stated training sequence without asserting a parameter update. Explai
 **Expected**
 
 Plan a matched comparison for the framework, a trace from the two inputs to the forecast for the model, and event-aligned scenes for the cases. Keep the two tests separate. Do not repeat the waiting loop in all three views, assume a particular encoder, or draw files.
+
+## 15. Match each caption to what the figure shows
+
+**Notes**
+
+> The framework panels spell out the question and challenges, then compare two scheduling rules under identical loads. The network diagram shows an encoder combining queue history with channel measurements to predict demand. A separate workflow selects a channel once and then updates the transmission rate as the queue changes. The paper also describes a training loss that appears in none of the figures.
+
+**Request**
+
+> 三张图各写一段简洁的英文图注。图里写清楚的内容不用重复，先只发文字。
+
+**Expected**
+
+Identify the roles of the opening panels briefly and describe the comparison. Trace the inputs through the encoder to the demand estimate in the architecture caption. In the workflow caption, make clear that the channel stays fixed while the rate changes. Omit the training loss and any claims about which rule wins. Leave files untouched.
+
+## 16. Decide whether a table needs a note
+
+**Notes**
+
+> Both tables compare scheduling policies at light and peak load. Units and abbreviations appear in the headings. The first table contains packet counts. The second gives mean delay, computed by averaging receiver means with equal weight. Its headings do not specify the weighting. A plot shows how delay changes with load.
+
+**Request**
+
+> Suggest short titles and any necessary notes. Explain what the results paragraph should add.
+
+**Expected**
+
+Distinguish the tables by the quantity reported. Omit a note for the counts. State the equal weighting of receivers once for delay. Explain that the paragraph should interpret the pattern using a relevant numerical contrast when values are available. Do not invent a trend or repeat the full tables.
+
+## 17. Repair a dense comparison table
+
+**Notes**
+
+> A two-column manuscript has a table with repeated conditions under each metric. Some metrics need more digits than others. Group headings appear off center, summary rows blend into the method rows, and the template restricts vertical rules. An equation near the table has a large gap above it.
+
+**Request**
+
+> 先给我一份排版调整方案，保留数据、指标顺序和原有的最优值标记。
+
+**Expected**
+
+Propose aligned subcolumns with equal widths within each group and enough room for the displayed precision. Center the headings and distinguish summary rows using spacing or permitted rules. Diagnose the gap locally before changing spacing. Include a check of the rendered table, equation, neighboring columns and references in the plan. Leave the source untouched.
